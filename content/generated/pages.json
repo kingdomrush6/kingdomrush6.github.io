@@ -365,6 +365,11 @@
           {
             "slug": "classic-mode",
             "label": "Classic Mode"
+          },
+          {
+            "slug": "gold-prospectors",
+            "label": "Gold Prospectors",
+            "description": "See current stats, skills, gold generation and when the tower is worth using."
           }
         ]
       },
@@ -1294,7 +1299,19 @@
               "Vez'nan"
             ]
           ]
-        }
+        },
+        "links": [
+          {
+            "slug": "walkthrough",
+            "label": "Walkthrough",
+            "description": "Get stage-by-stage strategy for all 18 campaign levels."
+          },
+          {
+            "slug": "achievements",
+            "label": "Achievements",
+            "description": "See all 53 achievements and the stages tied to specific objectives."
+          }
+        ]
       },
       {
         "id": "progression",
@@ -2518,14 +2535,14 @@
     "hero": {
       "eyebrow": "Genesis updates",
       "heading": "Kingdom Rush 6 Patch 1",
-      "lead": "Ironhide announced Kingdom Rush 6 Patch 1 on October 1, 2026 and said it would arrive early the following week. As of October 6, the official notice remains a preview. Its focus is progression, unlock costs, selected stages, targeting, Classic Mode, Rain of Fire, artillery, Bolin and bug fixes."
+      "lead": "Kingdom Rush 6 Patch 1 went live on October 6, 2026 for Steam, iOS, Android and Google Play Pass. Ironhide’s full changelog confirms progression and unlock reductions, more Casual gold, stage and targeting adjustments, Classic Rush changes, tower and spell buffs, and bug fixes."
     },
     "sections": [
       {
         "id": "status",
         "heading": "Kingdom Rush 6 Patch 1 Status",
         "paragraphs": [
-          "Patch 1 is announced, with an expected window of early in the week following the October 1 post. The announcement is still the latest official patch notice on October 6. It gives no exact release day. Ironhide says the live patch will be accompanied by a detailed changelog."
+          "Patch 1 was released on October 6, 2026. Ironhide marks Steam, iOS, Android and Google Play Pass as live. The full numeric changelog is available in the official release notice, replacing the October 1 preview as the current patch reference."
         ],
         "table": {
           "caption": "Patch 1 release information",
@@ -2539,20 +2556,20 @@
               "October 1, 2026"
             ],
             [
+              "Released / live",
+              "October 6, 2026"
+            ],
+            [
+              "Platforms",
+              "Steam, iOS, Android and Google Play Pass"
+            ],
+            [
               "Status reviewed",
-              "October 6, 2026 — announced"
+              "October 15, 2026 — released"
             ],
             [
-              "Expected timing",
-              "Early the following week, according to the October 1 post"
-            ],
-            [
-              "Exact release date",
-              "Not announced in the current notice"
-            ],
-            [
-              "Final numeric changelog",
-              "To accompany the live patch"
+              "Full numeric changelog",
+              "Published with the official October 6 release notice"
             ]
           ]
         }
@@ -2562,51 +2579,51 @@
         "heading": "Patch 1 Changes at a Glance",
         "paragraphs": [],
         "table": {
-          "caption": "Announced Patch 1 highlights",
+          "caption": "Released Patch 1 highlights",
           "columns": [
             "Area",
-            "Confirmed change in the preview"
+            "Confirmed change in the live patch"
           ],
           "rows": [
             [
               "Casual difficulty",
-              "More gold"
+              "20% more gold per enemy, with rounding; 2-gold enemies unchanged"
             ],
             [
               "Heroes and spells",
-              "Faster leveling and a stronger catch-up bonus"
+              "40% less total XP to hero level 10; 25% less to spell level 6"
             ],
             [
               "Unlocks",
-              "Fewer stars needed for towers, heroes and spells"
+              "15 Steam thresholds reduced; Drakkan 80 → 54 stars"
             ],
             [
               "Stages 3, 7 and 10",
-              "Tower spot and wave adjustments"
+              "Gentler early waves at 3; exit-side tower positions at 7 and 10"
             ],
             [
               "Targeting",
-              "Enemies near the exit remain targetable while visible on the path"
+              "Exit grid fixes on stages 11, 15 and 16"
             ],
             [
               "Classic Mode",
-              "Lower ability costs; fully upgraded starting towers on Impossible"
+              "Cheaper skills; all tower upgrades active on Impossible"
             ],
             [
               "Rain of Fire",
-              "Buff"
+              "Meteor damage 30–45 → 36–54; radius 60 → 70"
             ],
             [
-              "Artillery",
-              "Cost adjustments to make building easier"
+              "Artillery and Ironbark Treant",
+              "Cheaper total level-IV costs and increased damage"
             ],
             [
               "Bolin",
-              "Mine placement fix, buff and bug fixes"
+              "Mine Field places mines ahead toward incoming enemies"
             ],
             [
               "General fixes",
-              "Additional bug fixes"
+              "More than 50 bug fixes"
             ]
           ]
         }
@@ -2615,7 +2632,8 @@
         "id": "leveling",
         "heading": "Hero and Spell Leveling Changes",
         "paragraphs": [
-          "Both heroes and spells are due to level faster, with a stronger catch-up bonus. If you have stayed with an established team because another option is underleveled, this is the part of the preview most relevant to trying a different setup. The announcement does not give an experience multiplier or a new leveling formula."
+          "Heroes now need 72,000 total XP to reach level 10 instead of 120,000, a 40% reduction. Total XP at hero levels 2–9 is now 1,000 / 4,000 / 8,500 / 15,000 / 22,000 / 30,000 / 40,000 / 52,000. This makes newly acquired heroes easier to develop during the campaign without abandoning an established team for as long.",
+          "Spells need 90,000 total XP for level 6 instead of 120,000, a 25% reduction. The level 2–5 totals are 6,000 / 16,000 / 32,000 / 56,000. Spell XP multipliers are ×1.5 in Iron, ×1.25 in Blitz and ×1.1 in Spell Rush. These are progression changes rather than automatic increases to every spell’s damage."
         ],
         "links": [
           {
@@ -2634,7 +2652,8 @@
         "id": "economy",
         "heading": "Tower, Unlock and Economy Changes",
         "paragraphs": [
-          "The preview reduces the stars required to unlock towers, heroes and spells. It also announces more gold on Casual difficulty. These are separate changes: one affects access to your collection, while the other affects the resources you spend during a stage. The notice does not extend the Casual gold increase to every difficulty."
+          "Patch 1 reduces 15 Steam unlock thresholds. Gold Prospectors moves from 30 to 28 stars and Drakkan from 80 to 54. Other revised thresholds include Malik at 26, Rhodes at 32, Ignus at 38, Alchemist Shack at 40 and Illiana at 48. Completing every campaign stage with three stars earns 54 stars, reaching Drakkan in the new Steam progression.",
+          "Casual enemy rewards are multiplied by 1.2 and rounded per enemy. Enemies worth 2 gold, including Crows, Spiderlings and Skeletons, keep their old payouts. Normal, Veteran and Impossible gold rewards are unchanged. Collection unlocks and battle gold remain separate systems: cheaper access does not make a tower free to build during a stage."
         ],
         "links": [
           {
@@ -2648,8 +2667,8 @@
         "id": "stages",
         "heading": "Stages 3, 7 and 10 Changes",
         "paragraphs": [
-          "Ironhide identifies stages 3, 7 and 10 for adjustments to tower spots and waves. The preview does not publish the revised layouts or wave compositions. An older walkthrough can still explain the stage’s general goal, but its exact placement sequence may need another look after the update.",
-          "The targeting change concerns enemies near the exit: visible enemies on the path should remain valid targets. On a fresh attempt after the update, inspect build positions and routes before repeating an older placement sequence."
+          "Stage 3 Campaign has gentler early waves, particularly where Crows or Shadow Blades created excessive pressure. Other enemy mixes and pacing were adjusted to keep total gold income about the same. Recheck current wave previews rather than assuming an older exact opening still describes the battle.",
+          "Stage 7 gains one tower position near the exit in every mode, changing 11 positions to 12. Stage 10 Campaign gains an exit-side position and has a back-line position unblocked. Stage 8 has an adjusted path grid for easier Reinforcements blocking. Stages 11, 15 and 16 receive exit grid fixes so enemies still visible on the path remain attackable. Inspect these positions before repeating a pre-update layout."
         ],
         "links": [
           {
@@ -2663,7 +2682,8 @@
         "id": "classic-mode",
         "heading": "Classic Mode Changes",
         "paragraphs": [
-          "Classic Mode has two announced changes: lower ability costs and fully upgraded starting towers on Impossible. The Impossible rule is specific to that difficulty in Classic Mode. It is not an announcement that every tower in every mode will start at its highest level."
+          "Classic Rush on Impossible now activates all tower upgrades regardless of stage. This concerns upgrade availability, rather than making every placed tower start at level IV. It is a mode- and difficulty-specific rule; it does not grant fully built towers throughout the game.",
+          "Skill costs are lower. Poison Arrows now costs 250 / 200 / 200, Wrath of the Forest 250 / 150 / 150, Shrapnel Shot 250 / 250 / 250 and Holy Strike 200 / 125 / 125. Death Ray costs 300 / 150 / 150, Polymorph 250 / 100 / 100 and Supercharged Bolt 200 / 200. These reductions make established Classic setups less expensive to finish."
         ],
         "links": [
           {
@@ -2677,16 +2697,17 @@
         "id": "buffs",
         "heading": "Rain of Fire, Artillery and Bolin Changes",
         "paragraphs": [
-          "Rain of Fire receives a buff, artillery gets cost adjustments intended to make it easier to build, and Bolin receives a mine placement fix alongside a buff and bug fixes. The preview describes the direction of these changes without specifying new damage values, prices or skill numbers.",
-          "Test a changed tool in a familiar stage: check whether artillery fits your opening budget, Rain of Fire finishes a dangerous group, or Bolin’s mines contribute where intended. Familiar waves make the comparison easier to understand."
+          "Royal Catapult costs 780 gold in total through level IV, down from 830; its first two damage ranges are now 14–20 and 32–45. Dwarven Culverin costs 860 in total, down from 900, with damage of 10–14 / 25–33 / 45–59 / 70–90. Its second level costs 180, so not every individual upgrade became cheaper. Ironbark Treant costs 850 in total, down from 880, and deals 8–12 / 19–29 / 33–50 / 50–75 damage.",
+          "Rhodes moves at 40 instead of 32 and gains 20 health at every level, reaching 425 at level 10. Sunbeam cooldown is now 8 / 7 / 6 seconds. Rain of Fire meteors deal 36–54 damage instead of 30–45 and have radius 70 instead of 60; Unstable Core deals 24–36 instead of 20–25. Meteors now land on the path.",
+          "Bolin’s Mine Field places mines ahead of him toward incoming enemies, and is not used when an enemy is already close. Smoke Mortar targets the foremost enemy and no longer fires during cinematics. Try changed artillery in a familiar stage to see how the revised prices affect your opening."
         ]
       },
       {
         "id": "crashes",
         "heading": "Bug Fixes and Crash Support",
         "paragraphs": [
-          "Crash issues are being handled in parallel with the patch work. Ironhide’s October 1 post asks affected players to contact support with details about their setup. Record the stage, the action before the crash and whether it happens repeatedly; those details make the report more useful than a general description of a failed session.",
-          "The same notice offers Steam players an open beta to try. In the Steam Library, right-click the game, open Properties, choose Betas and select the open beta if it is available. This is a troubleshooting option from the official notice, not confirmation that stable Patch 1 has launched."
+          "Patch 1 includes more than 50 bug fixes across stages, heroes, towers, spells, enemies, progression and the interface. Stage 8 now finishes when its boss dies; stage 13 removes the boss shield after death. Spell casting is blocked after victory, closing the old opportunity to earn XP after the game had saved.",
+          "For a recurring crash on the current stable version, record the stage, device or PC setup, and the action immediately before the failure. Contact Ironhide support with those details. The older October 1 open-beta suggestion predates the stable release; use the current support guidance for any remaining issue."
         ],
         "externalLinks": [
           {
@@ -2697,10 +2718,10 @@
       },
       {
         "id": "pending-details",
-        "heading": "What Is Not Confirmed Yet",
+        "heading": "Full Changelog and Separate Content Updates",
         "paragraphs": [
-          "Ironhide has not published the final numeric values in the current notice; a detailed changelog is planned with the live patch. Exact unlock thresholds, experience changes, artillery prices and Rain of Fire or Bolin balance numbers are therefore still to come.",
-          "Patch 1 is also separate from the November and December mini-campaigns. Use the roadmap for new stages and roster additions, and the patch notice for changes to the game you already own. The preview’s list of adjusted stages does not add three new campaign stages."
+          "The final numeric Patch 1 changelog was published on October 6. It covers live balance values, progression thresholds and fixes; the October 1 preview describes the announcement history. Use the full release notes when comparing a price, experience requirement or stage adjustment with an older guide.",
+          "Patch 1 is separate from the November and December mini-campaigns. Use the roadmap for new stages and roster additions, and the patch notes for changes to the existing game. Adjusting stages 3, 7 and 10 does not add three new campaign stages."
         ],
         "links": [
           {
@@ -2720,6 +2741,10 @@
         "paragraphs": [],
         "externalLinks": [
           {
+            "label": "Ironhide: full Patch 1 changelog — October 6, 2026",
+            "url": "https://www.kingdomrushgenesis.com/News/534"
+          },
+          {
             "label": "Ironhide: Patch 1 announcement — October 1, 2026",
             "url": "https://www.ironhidegames.com/News/Details/532"
           },
@@ -2737,31 +2762,31 @@
     "faq": [
       {
         "question": "When is Kingdom Rush 6 Patch 1 coming out?",
-        "answer": "The October 1, 2026 announcement says early the following week. As of October 6, the official notice remains a preview with no exact release day."
+        "answer": "Patch 1 was released on October 6, 2026 for Steam, iOS, Android and Google Play Pass."
       },
       {
         "question": "What changes in Kingdom Rush 6 Patch 1?",
-        "answer": "The preview covers progression, unlock costs, Casual gold, selected stages, targeting, Classic Mode, Rain of Fire, artillery, Bolin and bug fixes."
+        "answer": "It changes progression, Steam unlock thresholds, Casual gold, stages, targeting, Classic Rush, tower and spell balance, and bug fixes."
       },
       {
         "question": "Does Patch 1 make heroes level faster?",
-        "answer": "Yes. Faster hero leveling and a stronger catch-up bonus are announced, with the same direction for spells."
+        "answer": "Yes. Total XP needed for hero level 10 falls from 120,000 to 72,000, a 40% reduction."
       },
       {
         "question": "Does Patch 1 change Classic Mode?",
-        "answer": "Yes. Ability costs are due to fall, and towers will start fully upgraded on Impossible in Classic Mode."
+        "answer": "Yes. Classic Rush has cheaper skills, and all tower upgrades are active on Impossible regardless of stage."
       },
       {
         "question": "Which stages are changing in Patch 1?",
-        "answer": "Stages 3, 7 and 10 are named for tower spot and wave adjustments."
+        "answer": "Stage 3 Campaign has gentler early waves; stage 7 gains an exit-side position in all modes; stage 10 Campaign gains an exit-side position and an unblocked back-line position."
       },
       {
         "question": "Is Rain of Fire being buffed?",
-        "answer": "Yes. The preview announces a buff without final numeric values."
+        "answer": "Yes. Meteor damage rises to 36–54 and radius to 70; Unstable Core damage rises to 24–36."
       },
       {
         "question": "Is Bolin being changed?",
-        "answer": "Yes. Ironhide announces a mine placement fix, a buff and bug fixes for Bolin."
+        "answer": "Yes. Mine Field lays mines ahead toward incoming enemies and is not used with an enemy already close. Smoke Mortar targeting is also fixed."
       }
     ],
     "screenshots": [],
@@ -2772,10 +2797,1218 @@
       "spells",
       "classic-mode"
     ],
-    "lastReviewed": "2026-10-06",
+    "lastReviewed": "2026-10-15",
     "sourceNotes": [
-      "Status reviewed 2026-10-06: https://www.ironhidegames.com/News/Details/532 ; https://www.kingdomrushgenesis.com/news ; https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=4259190&count=20&maxlength=0 . Latest Steam official announcement is October 1 at 13:45:26 UTC; no Patch 1 release/changelog in current feed.",
-      "October 1 highlights describe announced changes only. No exact release date or numeric balance values. Open beta is a separate crash-support option, not a stable Patch 1 release."
+      "Reviewed 2026-10-15: official live release and full numeric changelog: https://www.kingdomrushgenesis.com/News/534 . Released October 6 on Steam, iOS, Android and Google Play Pass.",
+      "Historical preview: https://www.ironhidegames.com/News/Details/532 . Live release supersedes preview timing and pending numeric statements."
+    ]
+  },
+  {
+    "enabled": true,
+    "slug": "gold-prospectors",
+    "pageType": "guide",
+    "navLabel": "Gold Prospectors",
+    "title": "Kingdom Rush 6 Gold Prospectors: Stats, Skills & Gold",
+    "description": "Kingdom Rush 6 Gold Prospectors guide with current stats, skills, unlock requirements, gold generation, upgrade costs, and when the tower is worth using.",
+    "keywords": [
+      "kingdom rush 6 gold prospectors",
+      "kingdom rush gold prospector",
+      "kingdom rush genesis gold prospectors",
+      "gold prospectors gold income"
+    ],
+    "primaryKeyword": "kingdom rush 6 gold prospectors",
+    "secondaryKeywords": [
+      "kingdom rush gold prospector",
+      "kingdom rush genesis gold prospectors",
+      "gold prospectors gold income"
+    ],
+    "searchIntent": "Kingdom Rush 6 Gold Prospectors guide with current stats, skills, unlock requirements, gold generation, upgrade costs, and when the tower is worth using.",
+    "priority": "P0",
+    "navVisible": true,
+    "parentSlug": "",
+    "wordCountTarget": 1500,
+    "factsStatus": "verified",
+    "hero": {
+      "eyebrow": "Genesis guide",
+      "heading": "Kingdom Rush 6 Gold Prospectors",
+      "lead": "Gold Prospectors is a physical-damage barracks tower that earns gold while its miners are free to dig. It costs 120 gold to build and 800 gold in total to reach level IV. After Patch 1, its Steam unlock is 28 stars. Bring it for sustained mining and supporting blocks when your other towers can already hold the route."
+    },
+    "sections": [
+      {
+        "id": "quick-facts",
+        "heading": "Gold Prospectors at a Glance",
+        "paragraphs": [
+          "Think of this tower as an economy investment with soldiers attached. Mining can fund later upgrades, but miners leaving to fight interrupt the basic income. A quiet position favors gold; a position beside a busy road favors blocking. Reserve Miners eventually lets those jobs coexist, at an additional cost.",
+          "The 28-star requirement below applies to Steam after the October 6 update, reduced from 30. On mobile, follow the unlock shown in your Tower Room; Steam star changes do not establish a separate mobile threshold."
+        ],
+        "table": {
+          "caption": "Gold Prospectors quick facts",
+          "columns": [
+            "Feature",
+            "Current value"
+          ],
+          "rows": [
+            [
+              "Tower type",
+              "Barracks; economy and ground support"
+            ],
+            [
+              "Damage type",
+              "Physical unit attacks"
+            ],
+            [
+              "Steam unlock",
+              "28 stars after Patch 1"
+            ],
+            [
+              "Build cost",
+              "120 gold"
+            ],
+            [
+              "Total cost to level IV",
+              "800 gold before skills"
+            ],
+            [
+              "Units",
+              "Up to 8 miners"
+            ],
+            [
+              "Ultimate",
+              "Gold Rush"
+            ],
+            [
+              "Basic mining",
+              "Only while no eligible nearby enemy needs engaging and no miner is fighting"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "slug": "towers",
+            "label": "Towers",
+            "description": "Compare the full tower roster and each combat role."
+          },
+          {
+            "slug": "patch-1",
+            "label": "Patch 1",
+            "description": "Read the Steam unlock change and current balance adjustments."
+          }
+        ]
+      },
+      {
+        "id": "levels",
+        "heading": "Gold Prospectors Levels and Stats",
+        "paragraphs": [
+          "These are base unit values before Upgrades-room bonuses. The cost column is the price of that individual level; the running total prevents confusing a 300-gold final upgrade with the full investment. A miner is not an armored knight, so do not evaluate this tower only by its maximum unit count."
+        ],
+        "table": {
+          "caption": "Base levels, costs and miner stats",
+          "columns": [
+            "Level",
+            "Build / upgrade",
+            "Total spent",
+            "Unit HP",
+            "Physical damage"
+          ],
+          "rows": [
+            [
+              "I",
+              "120 gold",
+              "120 gold",
+              "40",
+              "3\u20135"
+            ],
+            [
+              "II",
+              "160 gold",
+              "280 gold",
+              "60",
+              "4\u20137"
+            ],
+            [
+              "III",
+              "220 gold",
+              "500 gold",
+              "90",
+              "7\u201311"
+            ],
+            [
+              "IV",
+              "300 gold",
+              "800 gold",
+              "120",
+              "10\u201315"
+            ]
+          ]
+        },
+        "subsections": [
+          {
+            "heading": "When to upgrade",
+            "paragraphs": [
+              "Upgrade when the next purchase solves a visible problem. More miner health and damage can help a supporting block, while a higher mining rate matters only when the tower actually works. If a ranged threat is escaping, buying a miner upgrade does not supply the missing anti-air coverage. Put that gold into the tower that can hit it."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mining",
+        "heading": "How Gold Prospectors Generate Gold",
+        "paragraphs": [
+          "Without Reserve Miners, the tower mines when no eligible unblocked ground enemy is nearby and none of its miners is fighting. It dispatches miners toward such enemies instead of treating digging as unconditional passive income. This makes placement part of the economy: repeated combat can leave a seemingly safe investment producing very little.",
+          "Basic mining pays every 3 seconds: 1\u20132 gold at level I, 1\u20133 at II, 2\u20133 at III, and 2\u20134 at IV. All Gold Prospectors share a 300-gold mining cap per wave. Several mines therefore do not create a separate full allowance for each tower.",
+          "For a transparent baseline, divide cost by an assumed average payout per second. At level I, a midpoint payout of 1.5 every 3 seconds means 0.5 gold per second: 120 \u00f7 0.5 = 240 seconds, or 4 minutes of uninterrupted mining. At level IV, a midpoint payout of 3 every 3 seconds means 1 gold per second: 800 \u00f7 1 = 800 seconds, or 13 minutes 20 seconds.",
+          "Those are illustrative midpoint calculations, not guaranteed returns. They exclude skills, Gold Rush, the shared cap and every interruption. At the level-IV payout extremes, the same 800-gold investment takes 10\u201320 quiet minutes. A battle ending early can leave the investment unpaid even if the tower never stops digging."
+        ]
+      },
+      {
+        "id": "skills",
+        "heading": "Gold Prospectors Skills",
+        "paragraphs": [
+          "Level IV opens three skills bought during the battle. Pick them for the job you need rather than automatically buying every rank. Spending gold to improve income still postpones the point at which your mine has returned the money invested."
+        ],
+        "subsections": [
+          {
+            "heading": "Mad Spelunkers",
+            "paragraphs": [
+              "A mine cart damages enemies and releases two temporary dwarves. Each rank costs 150 gold, and the skill has a 20-second cooldown. Its cart deals explosive damage, while the released dwarves provide physical melee support. This is a combat purchase: use it to reinforce a pressured route instead of counting its price as an immediate economic gain."
+            ]
+          },
+          {
+            "heading": "Tunnel Blast",
+            "paragraphs": [
+              "Emerging dwarves damage and stun nearby enemies. Its three ranks cost 200 gold each; the stun grows from 1 to 1.5 to 2 seconds. That interruption gives neighboring damage towers more time to work. Buy it where miners regularly engage a threatening group; a remote mining position has fewer chances to benefit from the combat effect."
+            ]
+          },
+          {
+            "heading": "Reserve Miners",
+            "paragraphs": [
+              "This is the income skill for a tower that keeps being dragged into combat. Its ranks cost 250, 100 and 100 gold, and allow mining during fights at 100%, 150% and 200% of the normal rate respectively. Compare that extra spending with the remaining battle length. The shared per-wave mining limit still matters, even after improving the rate."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ultimate",
+        "heading": "Gold Rush Ultimate",
+        "paragraphs": [
+          "Gold Rush comes from Ultimate Defenders in the barracks Upgrades tree, costing 5 upgrade points. It is separate from the three gold-bought level-IV skills. Once enabled, the tower strikes a large vein after 50 seconds of mining, paying 18\u201324 gold every half-second over 1.5 seconds.",
+          "The relevant clock is mining time. Do not assume that merely surviving for 50 seconds guarantees a payout if the miners have spent that time fighting. A sheltered mine is better able to build toward the vein. Reserve Miners changes the value of a combat position because it keeps digging possible while soldiers engage.",
+          "Plan the payout as help for later purchases. If a dangerous wave reaches your weak lane before the next vein, spend the gold you already have on defense. A future economic benefit cannot rescue a tower line that has already been bypassed."
+        ]
+      },
+      {
+        "id": "worth-it",
+        "heading": "Is Gold Prospectors Worth It?",
+        "paragraphs": [
+          "Yes, when you can afford the opening investment, protect enough mining time and spend the proceeds before the stage ends. It is less appealing when early combat is already unstable, the remaining battle is short, or the build position would produce much more value as a damage tower.",
+          "A practical approach is to establish your main damage and blocking first, then add an inexpensive mine in a quiet spot. Observe whether it is really digging before upgrading. If it repeatedly sends miners to fight, either accept its support role or budget for Reserve Miners; do not judge it by an uninterrupted-income calculation.",
+          "The tower slot also has a cost. Choosing an economy tower can remove an answer to flying enemies, heavy armor or a crowded lane from your loadout. A useful test is whether your other choices cover those threats without needing emergency spells on every wave. If they do, mining can strengthen the late game. If they do not, another combat option is usually the more reliable fix."
+        ]
+      },
+      {
+        "id": "barracks",
+        "heading": "Gold Prospectors vs Other Barracks Towers",
+        "paragraphs": [
+          "Compare what the army needs from a barracks slot, rather than treating every soldier tower as interchangeable. A durable block and a profitable mine answer different problems. The broader tier list remains the place for overall tower rankings."
+        ],
+        "table": {
+          "caption": "Barracks roles and tradeoffs",
+          "columns": [
+            "Tower",
+            "Main planning role",
+            "Tradeoff to consider"
+          ],
+          "rows": [
+            [
+              "Knights Order",
+              "Dedicated defensive blocking",
+              "Choose when holding a dangerous group matters more than mining."
+            ],
+            [
+              "Wildcat Huntresses",
+              "Combat-focused barracks alternative",
+              "Compare its fighting contribution with the support your damage towers need."
+            ],
+            [
+              "Gold Prospectors",
+              "Mining with supporting ground units",
+              "Combat can interrupt base income; economy skills require more investment."
+            ]
+          ]
+        },
+        "links": [
+          {
+            "slug": "tier-list",
+            "label": "Tier List",
+            "description": "See broader recommendations without turning this comparison into another ranking."
+          }
+        ]
+      },
+      {
+        "id": "stages-modes",
+        "heading": "Best Stages and Modes for Gold Prospectors",
+        "paragraphs": [
+          "Favor battles with a secure opening, a quiet build position and enough remaining time to spend the mined gold. A longer stage is not automatically ideal: constant fighting near the mine can be worse than a shorter stage with a protected economy position. Check the map before committing the loadout.",
+          "Iron challenges restrict tower choices, so check the allowed roster on the stage screen. Do not assume a campaign loadout carries across. Classic Rush uses the original tower lines rather than Gold Prospectors, so its economy planning needs a different approach.",
+          "Use the walkthrough for battle planning and the map guide for campaign order. Together they help you decide where an economy experiment fits your progress, without relying on a universal placement prescription."
+        ],
+        "links": [
+          {
+            "slug": "walkthrough",
+            "label": "Walkthrough",
+            "description": "Plan combat before investing in a mining tower."
+          },
+          {
+            "slug": "map-stages",
+            "label": "Map & Stages",
+            "description": "Locate your next campaign battle."
+          },
+          {
+            "slug": "",
+            "label": "Kingdom Rush 6 Guide",
+            "description": "Return to the main guide hub."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do you unlock Gold Prospectors in Kingdom Rush 6?",
+        "answer": "On Steam, Gold Prospectors unlocks at 28 stars after Patch 1, down from 30. On mobile, use the requirement displayed in your Tower Room."
+      },
+      {
+        "question": "How does Gold Prospectors make gold?",
+        "answer": "It mines at intervals when no eligible nearby ground enemy needs engaging and no miner is fighting. Reserve Miners allows income during combat. Mining has a shared 300-gold cap per wave."
+      },
+      {
+        "question": "Is Gold Prospectors worth using?",
+        "answer": "It is useful when your defenses can support a long enough mining window. Prioritize direct combat if early leaks or missing threat coverage are the problem."
+      },
+      {
+        "question": "What type of tower is Gold Prospectors?",
+        "answer": "It is a barracks tower with physical-damage miners and an economy role. Its Mad Spelunkers cart also deals explosive damage."
+      },
+      {
+        "question": "What is the Gold Prospectors Ultimate?",
+        "answer": "Gold Rush adds a large-vein payout after 50 seconds of mining. Enable it through Ultimate Defenders in the barracks Upgrades tree."
+      },
+      {
+        "question": "Does Gold Prospectors work in Classic Mode?",
+        "answer": "Classic Rush uses the original barracks progression instead of Gold Prospectors. Check each mode\u2019s tower restrictions before planning a mining strategy."
+      },
+      {
+        "question": "Which towers are similar to Gold Prospectors?",
+        "answer": "Knights Order and Wildcat Huntresses are the other barracks choices, but their combat roles differ from the Prospectors\u2019 mining emphasis."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "towers",
+      "tier-list",
+      "walkthrough",
+      "map-stages"
+    ],
+    "lastReviewed": "2026-10-15",
+    "sourceNotes": [
+      "Reviewed 2026-10-15. Official Patch 1 Steam threshold: https://www.kingdomrushgenesis.com/News/534 ; 30 \u2192 28 stars. Matches current Wikily, while kingdomrush6.site retains the old 30-star value. No mobile numeric unlock asserted.",
+      "Base costs, HP, damage, skill names/costs, Ultimate: https://new.wikily.gg/kingdom-rush-6-genesis/towers/gold-prospectors ; https://kingdomrush6.site/towers/gold-prospectors . Mining cadence and cap cross-check: https://kingdomrush6.site/gold . Arithmetic is illustrative midpoint calculation, not guaranteed income."
+    ]
+  },
+  {
+    "enabled": true,
+    "slug": "achievements",
+    "pageType": "list",
+    "navLabel": "Achievements",
+    "title": "Kingdom Rush 6 Achievements: All 53 & How to Unlock",
+    "description": "Complete Kingdom Rush 6 achievements guide with all 53 Steam achievements, unlock requirements, stage-specific objectives, and practical tips.",
+    "keywords": [
+      "kingdom rush 6 achievements",
+      "kingdom rush genesis achievements",
+      "kingdom rush 6 imperial gunner",
+      "kingdom rush 6 wandering spirits"
+    ],
+    "primaryKeyword": "kingdom rush 6 achievements",
+    "secondaryKeywords": [
+      "kingdom rush genesis achievements",
+      "kingdom rush 6 imperial gunner",
+      "kingdom rush 6 wandering spirits"
+    ],
+    "searchIntent": "Complete Kingdom Rush 6 achievements guide with all 53 Steam achievements, unlock requirements, stage-specific objectives, and practical tips.",
+    "priority": "P0",
+    "navVisible": true,
+    "parentSlug": "",
+    "wordCountTarget": 2400,
+    "factsStatus": "verified",
+    "hero": {
+      "eyebrow": "Genesis guide",
+      "heading": "Kingdom Rush 6 Achievements",
+      "lead": "Kingdom Rush 6: Genesis TD currently has 53 Steam achievements. This index lists every achievement, its requirement, related stage or character, and a practical completion tip. Use the categories to plan campaign clears, scenery searches, hero leveling and challenge replays."
+    },
+    "sections": [
+      {
+        "id": "achievement-overview",
+        "heading": "Achievement Checklist at a Glance",
+        "paragraphs": [
+          "Total: 53 Steam achievements. Start with campaign and story clears, then use the stage-specific, hero, tower, spell and challenge sections below to find your next objective. Interactive scenery goals are included alongside combat requirements. These are editorial browsing groups, rather than Steam categories.",
+          "Use the contents links to jump to a category, or your browser’s Find command to locate an achievement name in the complete table. Check the requirement before replaying: winning a stage, finishing a local interaction and using its special weapon can be three separate goals."
+        ]
+      },
+      {
+        "id": "all-achievements",
+        "heading": "All 53 Kingdom Rush 6 Achievements",
+        "paragraphs": [
+          "The complete Steam list is below, including the least commonly completed objectives. Category labels are our browsing groups, not categories assigned by Steam. Requirements are paraphrased while preserving their numeric targets. Use your browser\u2019s Find command to jump to a specific name such as Imperial Gunner or Wandering Spirits."
+        ],
+        "table": {
+          "caption": "All 53 Steam achievements",
+          "columns": [
+            "Achievement",
+            "Requirement",
+            "Category",
+            "Where / related content",
+            "Practical tip"
+          ],
+          "rows": [
+            [
+              "DOC, I'M FROM THE FUTURE",
+              "Finish the tutorial with a three-star result.",
+              "Campaign",
+              "Linirean Castle",
+              "Keep the first clear focused on preventing leaks; return for the castle interactions afterward."
+            ],
+            [
+              "MIGHTY I",
+              "Defeat 500 enemies.",
+              "Progression",
+              "Any battle",
+              "Let normal campaign progress build this total rather than sacrificing a clear to chase kills."
+            ],
+            [
+              "MIGHTY II",
+              "Defeat 3,000 enemies.",
+              "Progression",
+              "Any battle",
+              "Continue through the campaign and revisit useful stages while developing your preferred heroes."
+            ],
+            [
+              "MASTER ARCHITECT",
+              "Construct 100 towers.",
+              "Progression",
+              "Towers",
+              "Build the defenses your runs need; avoid spending your opening budget on unnecessary construction."
+            ],
+            [
+              "ACAROTH STILL STANDS!",
+              "Repel the attack on Acaroth Fortress.",
+              "Campaign / story",
+              "Stage 8: Fortress of Acaroth",
+              "Complete the Gor'Thok encounter while preserving enough damage coverage for the accompanying enemies."
+            ],
+            [
+              "COW-ARD SPIES",
+              "Locate the disguised spies at Linirean Castle.",
+              "Interactive",
+              "Stage 1: Linirean Castle",
+              "Inspect scenery around the castle between wave management tasks; this objective is separate from the tutorial clear."
+            ],
+            [
+              "YOU'VE GOT MY SHEEP",
+              "Bring baby Jenkins into the battle.",
+              "Interactive",
+              "Raided Farmlands / baby Jenkins",
+              "Look for the sheep interaction after stabilizing the lane; a normal stage victory alone is not the objective."
+            ],
+            [
+              "NOT DEAD YETI",
+              "Beat the boss at Abominable Lair.",
+              "Campaign / boss",
+              "Stage 10: Abominable Lair",
+              "Prepare for J.T. and keep restoring frozen towers so the boss cannot shut down your main damage."
+            ],
+            [
+              "KOMBO FINISHER",
+              "See how the Path of Peril duel ends.",
+              "Interactive",
+              "Stage 9: Path of Peril",
+              "Watch the duel event while keeping your heroes available to cover the route; do not confuse it with pillar kills."
+            ],
+            [
+              "FORCED MOLTING",
+              "Defeat Frostbite Nest's spider boss.",
+              "Campaign / boss",
+              "Stage 11: Frostbite Nest",
+              "Build sustained physical damage for Sarelgaz and keep dealing with the spiders during her absences."
+            ],
+            [
+              "WELCOME TO THE MASTERCLASS",
+              "Clear Arcane Academy without triggering the statues' teleport.",
+              "Stage challenge",
+              "Stage 2: Arcane Academy",
+              "Stop enemies before the exit statues need to rescue them; save a spell for a dangerous leak."
+            ],
+            [
+              "DEFENDER OF THE PAST",
+              "Earn three stars on every Past Linirea stage.",
+              "Campaign / region",
+              "Past Linirea",
+              "Use the campaign map to find the missing star result rather than replaying stages already finished perfectly."
+            ],
+            [
+              "MAXIMUM EFFORT",
+              "Trigger tower ultimates 100 times.",
+              "Tower",
+              "Tower ultimates",
+              "Enable the relevant upgrade-tree ultimates and use those tower types during your regular stage clears."
+            ],
+            [
+              "MIGHTY III",
+              "Defeat 10,000 enemies.",
+              "Progression",
+              "Any battle",
+              "Treat this as a long-term total while completing challenge and hero goals instead of forcing one extended fight."
+            ],
+            [
+              "SHIELDBREAKER",
+              "Defeat Stormcloud Halls' troll king.",
+              "Campaign / boss",
+              "Stage 13: Stormcloud Halls",
+              "Use the stage's Sunray Tower in the boss plan and retain defenses for both routes."
+            ],
+            [
+              "CHECKMATE!",
+              "Win Arcane Academy's chess game.",
+              "Interactive",
+              "Stage 2: Arcane Academy",
+              "Find the chess interaction and finish it during a safe moment; merely clearing the stage does not replace it."
+            ],
+            [
+              "GAME OF CROWNS",
+              "Successfully hold Castle Blackburn.",
+              "Campaign / story",
+              "Stage 15: Castle Blackburn",
+              "Prepare magic damage for the armored boss and keep a fallback plan when nearby towers are stunned."
+            ],
+            [
+              "OFF THE RAILS!",
+              "Free Steven's stuck minecart.",
+              "Interactive",
+              "Western Wall / minecart",
+              "Inspect the minecart scenery during a stable stretch and complete its interaction before moving on."
+            ],
+            [
+              "STONE COLD DEAD",
+              "Defeat 50 Gargoyles before their regeneration completes.",
+              "Enemy",
+              "Gargoyles",
+              "Keep damage on regenerating targets rather than leaving them unattended while you chase fresh enemies."
+            ],
+            [
+              "MY CABBAGES!",
+              "Wreck the vendor's cart at Linirean Castle.",
+              "Interactive",
+              "Stage 1: Linirean Castle",
+              "Find the scenery cart during a replay; keep the defensive lane covered while interacting with it."
+            ],
+            [
+              "PLAYING WITH POWER",
+              "Bring any player spell to level 6.",
+              "Spell",
+              "Any player spell",
+              "Keep using the same useful spell through legitimate battles so its progress is not spread across the collection."
+            ],
+            [
+              "PROMISE KEPT",
+              "Defeat Vez'nan in his tower.",
+              "Campaign / boss",
+              "Stage 18: Vez'nan's Tower",
+              "Keep defenses running throughout the final encounter and hold a damage option for the decisive phase."
+            ],
+            [
+              "UNDERMOUNTAIN SPELUNKER",
+              "Earn three stars across every Stormcloud Depths stage.",
+              "Campaign / region",
+              "Stormcloud Depths",
+              "Check the regional map for incomplete ratings; the boss victory alone does not guarantee every three-star result."
+            ],
+            [
+              "THAT'S A LOT OF FISH!",
+              "Assist the Raided Farmlands fisherman.",
+              "Interactive",
+              "Stage 3: Raided Farmlands",
+              "Watch the water interaction during a safe wave gap and help the fisherman without neglecting flying coverage."
+            ],
+            [
+              "LORD OF DESTRUCTION",
+              "Defeat 50 enemies with Lord Blackburn fighting for you.",
+              "Stage combat",
+              "Lord Blackburn as an ally",
+              "Count kills while Blackburn is your combat ally; defeating him as an enemy is a different objective."
+            ],
+            [
+              "TROLLS ON ICE",
+              "Defeat 30 Troll Pathfinders while they are skating.",
+              "Enemy",
+              "Skating Troll Pathfinders",
+              "Attack them during the skating state; killing the same enemy type outside that state misses the condition."
+            ],
+            [
+              "WREAK HAVOC",
+              "Break every vase in Ha'kraj Village.",
+              "Interactive",
+              "Stage 12: Ha'kraj Village",
+              "Sweep the scenery systematically and recheck obscured areas after a wave, rather than stopping after the first vase."
+            ],
+            [
+              "DEPOWER OF LOVE",
+              "Discover the out-of-time vehicle in Brightwick Town.",
+              "Interactive",
+              "Stage 14: Brightwick Town",
+              "Search town scenery separately from building upgrades; finding the vehicle and improving the town are different goals."
+            ],
+            [
+              "COMMUNITY BUILDING",
+              "Upgrade Brightwick Town's buildings completely.",
+              "Stage economy",
+              "Stage 14: Brightwick Town",
+              "Budget for the local buildings after establishing lane damage; tower upgrades alone do not complete this objective."
+            ],
+            [
+              "BATTLEMAGE",
+              "Get Zefira to level 10.",
+              "Hero",
+              "Zefira",
+              "Keep Zefira active through your remaining campaign or challenge battles and check her level before switching heroes."
+            ],
+            [
+              "FEELING LUCKY",
+              "Back the winning knight five times at Paladin Enclave.",
+              "Interactive",
+              "Stage 17: Paladin Enclave",
+              "Leave room in the battle budget for bets and track wins, since participating is not the same as winning."
+            ],
+            [
+              "MY WORK HERE IS DONE",
+              "Earn three stars on every Eastern Regions stage.",
+              "Campaign / region",
+              "Eastern Regions",
+              "Review each stage rating in the region and revisit only the results that still lack their third star."
+            ],
+            [
+              "LAST MARCH OF THE TREANTS",
+              "Let Golden Grove's Old Treants defeat 20 enemies.",
+              "Stage combat",
+              "Stage 16: Golden Grove",
+              "Use the friendly Old Treant interactions when groups are in reach rather than clearing every group first with spells."
+            ],
+            [
+              "SHARPSHOOTER",
+              "Get Bolin to level 10.",
+              "Hero",
+              "Bolin",
+              "Use Bolin during productive clears; Patch 1's hero experience reduction makes catching him up less expensive."
+            ],
+            [
+              "SORCERER PROTECTION PROGRAM",
+              "Clear Stormcloud Halls with every sorcerer surviving.",
+              "Stage challenge",
+              "Stage 13: Stormcloud Halls",
+              "Check the sorcerers throughout the fight and prioritize an approaching threat before it compromises the objective."
+            ],
+            [
+              "TIME SAVIOUR",
+              "Get Gerald to level 10.",
+              "Hero",
+              "Gerald",
+              "Keep Gerald in your active pair while finishing stages and move him out of danger instead of repeatedly losing him."
+            ],
+            [
+              "EXCELSIOR!",
+              "Defeat 15 enemies with Nivus' Disintegrate.",
+              "Stage combat",
+              "Stage 6: Lozagon Tower / Nivus",
+              "Use Nivus' spell cycle and allow Disintegrate to secure kills; ordinary tower kills do not substitute."
+            ],
+            [
+              "THREE EYES ON EVERY FISH",
+              "Catch three strange fish at Castle Blackburn.",
+              "Interactive",
+              "Stage 15: Castle Blackburn",
+              "Watch the fishing interaction after securing the path, and track the strange catches separately from the boss fight."
+            ],
+            [
+              "BURNING SUN",
+              "Deal 15,000 damage with Stormcloud Halls' Sunray Tower.",
+              "Stage combat",
+              "Stage 13: Stormcloud Halls",
+              "Make the local Sunray Tower part of the fight; damage from your normal towers does not meet this condition."
+            ],
+            [
+              "BATTLEBOUND",
+              "Get Connor to level 10.",
+              "Hero",
+              "Connor",
+              "Bring Connor into useful replays and challenge attempts, then check his actual level rather than assuming campaign completion suffices."
+            ],
+            [
+              "PROTEIN-RICH",
+              "Destroy 10 egg nests at Frostbite Nest.",
+              "Stage objective",
+              "Stage 11: Frostbite Nest",
+              "Look for the egg nests during the fight and work on them while your standing defenses handle the lane."
+            ],
+            [
+              "MY SON'S AN ENGINEER",
+              "Defeat 20 enemies with Western Wall's dwarven Crane.",
+              "Stage combat",
+              "Stage 4: Western Wall",
+              "Use the crane on clustered ground enemies, leaving ranged towers responsible for enemies it cannot reach."
+            ],
+            [
+              "WANDERING SPIRITS",
+              "Locate every forest spirit in Silveroak Village.",
+              "Interactive",
+              "Stage 5: Silveroak Village",
+              "Search the full forest scene during stable wave intervals; this is a scenery search rather than a hero-level goal."
+            ],
+            [
+              "YOU'RE AN ALL STAR",
+              "Collect 100 stars.",
+              "Progression",
+              "Campaign and challenge progress",
+              "Use the map to choose unfinished star rewards instead of replaying already completed objectives with no remaining stars."
+            ],
+            [
+              "SILVER BLESSINGS",
+              "Catch 20 enemies in one activation of the Silver Oak's power.",
+              "Stage combat",
+              "Stage 5: Silveroak Village",
+              "Wait for a sufficiently large group within the tree's area before activating; several small groups do not equal one use."
+            ],
+            [
+              "THE CAVALRY IS HERE!",
+              "Use at least 20 horse riders in Three-Side Ambush.",
+              "Stage combat",
+              "Stage 7: Three-Side Ambush",
+              "Keep using the stable during the battle while funding your regular defenses; one dramatic cavalry charge is insufficient."
+            ],
+            [
+              "THERE CAN BE ONLY ONE",
+              "Hold Paladin Enclave without a lost duel.",
+              "Stage challenge",
+              "Stage 17: Paladin Enclave",
+              "Monitor the duel objective throughout the run and distinguish it from the separate betting achievement."
+            ],
+            [
+              "RENOVATIONS NEEDED",
+              "Defeat 30 enemies with Path of Peril's pillars.",
+              "Stage combat",
+              "Stage 9: Path of Peril",
+              "Wait for groups beneath a pillar and move your own heroes out of the landing area before toppling it."
+            ],
+            [
+              "DECORATED STRATEGIST",
+              "Finish the campaign on Veteran.",
+              "Difficulty",
+              "All campaign stages / Veteran",
+              "Review completion on the requested difficulty; a Normal clear is useful practice but does not replace the Veteran objective."
+            ],
+            [
+              "ALL YOU CAN EAT BUFFET",
+              "Have Abominable Lair's boss eat 30 enemies.",
+              "Stage challenge",
+              "Stage 10: Abominable Lair",
+              "Pursue the feeding objective on a dedicated attempt; killing the boss as quickly as possible can work against it."
+            ],
+            [
+              "IMPERIAL GUNNER",
+              "Defeat five enemies with one imperial walker shot.",
+              "Stage combat",
+              "Imperial walker",
+              "Aim for a clustered group with weakened enemies so one shot supplies all five kills; separate shots do not combine."
+            ],
+            [
+              "IRON FIST",
+              "Win every campaign Iron Mode challenge.",
+              "Challenge mode",
+              "All campaign Iron challenges",
+              "Track each Iron clear on the map and rebuild around the stage's restricted tower roster before starting."
+            ],
+            [
+              "SUPREME WAR LEADER",
+              "Finish the campaign on Impossible.",
+              "Difficulty",
+              "All campaign stages / Impossible",
+              "Unlock Impossible by finishing stage 18, then check campaign completion at that difficulty rather than assuming Veteran progress transfers."
+            ]
+          ]
+        },
+        "externalLinks": [
+          {
+            "label": "Steam: current global achievement list",
+            "url": "https://steamcommunity.com/stats/4259190/achievements"
+          }
+        ]
+      },
+      {
+        "id": "campaign-story",
+        "heading": "Campaign and Story Achievements",
+        "paragraphs": [
+          "Start by separating a stage victory from a regional three-star goal. Acaroth Still Stands!, Not Dead Yeti, Forced Molting, Shieldbreaker, Game of Crowns and Promise Kept follow major story encounters. Defender of the Past, Undermountain Spelunker and My Work Here Is Done require three stars across their respective regions, so one missed rating can leave a region achievement unfinished.",
+          "Complete the campaign before treating every missing badge as a grind. Doing so reveals which ordinary kill, construction and ultimate totals you still need. It also unlocks Impossible after stage 18 under Patch 1. Keep a separate checklist for Veteran and Impossible because Decorated Strategist and Supreme War Leader ask for specific difficulty completions."
+        ],
+        "links": [
+          {
+            "slug": "walkthrough",
+            "label": "Walkthrough",
+            "description": "Plan all 18 campaign clears and boss preparations."
+          },
+          {
+            "slug": "map-stages",
+            "label": "Map & Stages",
+            "description": "Match missing objectives to campaign order."
+          }
+        ]
+      },
+      {
+        "id": "stage-specific",
+        "heading": "Stage-Specific Achievements",
+        "paragraphs": [
+          "When a requirement names a location, return to that stage with one clear objective. A scenery search, a local weapon damage target and a boss victory can share a map without sharing a completion condition. Keep the table open for the exact target rather than relying on the stage\u2019s victory screen alone."
+        ],
+        "subsections": [
+          {
+            "heading": "Linirean Castle and Arcane Academy",
+            "paragraphs": [
+              "At Linirean Castle, the tutorial result, disguised spies and vendor cart are separate tasks. Secure the defensive route before looking away to inspect scenery. Arcane Academy pairs the chess interaction with Welcome to the Masterclass, whose condition is a clear without activating the statues\u2019 teleport. For that run, stop leaks before the statues intervene; winning after a rescue misses the special restriction."
+            ]
+          },
+          {
+            "heading": "Abominable Lair and Frostbite Nest",
+            "paragraphs": [
+              "Not Dead Yeti and Forced Molting reward the corresponding boss victories. All You Can Eat Buffet instead needs the Abominable Lair boss to eat 30 enemies, so a fast damage-focused clear can conflict with the feeding objective. At Frostbite Nest, Protein-Rich asks for 10 destroyed egg nests. Work on that goal without forgetting the combat pressure during the boss encounter."
+            ]
+          },
+          {
+            "heading": "Brightwick Town and Paladin Enclave",
+            "paragraphs": [
+              "Community Building concerns the town\u2019s own buildings, while Depower of Love concerns its unusual vehicle. Reserve a building budget after your lane is secure. At Paladin Enclave, Feeling Lucky needs five winning bets, whereas There Can Be Only One asks for a defense without a lost duel. Keep those conditions distinct when planning a replay; neither is simply a reward for finishing stage 17."
+            ]
+          },
+          {
+            "heading": "Castle Blackburn and Stormcloud Halls",
+            "paragraphs": [
+              "Castle Blackburn combines a story defense with three strange fish catches. Stormcloud Halls has three different goals: defeat the troll king, keep every sorcerer alive, and deal 15,000 damage with the local Sunray Tower. Check sorcerer safety while using that tower. Ordinary magic damage from another tower does not count as Sunray damage."
+            ]
+          },
+          {
+            "heading": "Silveroak Village and Path of Peril",
+            "paragraphs": [
+              "Wandering Spirits is the Silveroak forest-spirit search. Silver Blessings is a separate single-activation crowd target: the Silver Oak must trap 20 enemies in one use. Path of Peril pairs its duel scene with pillar kills. Move your own units out before toppling a pillar and wait for a meaningful enemy group if working toward Renovations Needed."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hero-tower-spell",
+        "heading": "Hero, Tower and Spell Achievements",
+        "paragraphs": [
+          "The four named level-10 hero achievements are Battlemage for Zefira, Sharpshooter for Bolin, Time Saviour for Gerald and Battlebound for Connor. These are specific character targets, not a requirement to maximize every hero. Keep a needed hero in your active pair while completing useful stages instead of swapping away just before reaching the target.",
+          "Playing with Power needs any player spell at level 6. Patch 1 reduces the total experience needed for that top level by 25%, while level-10 hero experience is reduced by 40%. Those changes affect the time investment; the achievement levels remain the same. Cast spells during active battles: the patch also prevents casting after victory.",
+          "Maximum Effort tracks tower ultimate use. Master Architect tracks tower construction. Both can progress alongside normal play, but neither requires replacing a working defense just to inflate a counter. Enemy and local-weapon conditions deserve more attention: a Gargoyle must die before regeneration finishes, and Imperial Gunner needs all five kills from a single walker shot."
+        ],
+        "links": [
+          {
+            "slug": "heroes",
+            "label": "Heroes",
+            "description": "Find the hero you still need to level."
+          },
+          {
+            "slug": "towers",
+            "label": "Towers",
+            "description": "Check tower roles and ultimate planning."
+          },
+          {
+            "slug": "spells",
+            "label": "Spells",
+            "description": "Choose a useful spell to develop."
+          },
+          {
+            "slug": "enemies",
+            "label": "Enemies",
+            "description": "Recognize state-specific targets such as Gargoyles."
+          }
+        ]
+      },
+      {
+        "id": "hardest",
+        "heading": "Hardest Kingdom Rush 6 Achievements",
+        "paragraphs": [
+          "At review time on October 15, 2026, Steam global achievement completion percentages were 4.5% for Supreme War Leader, 6.1% for Iron Fist, 7.0% for Imperial Gunner and 7.3% for All You Can Eat Buffet. These are global player completion figures, not a universal difficulty ranking, and they change as more players finish the game.",
+          "The low-completion group mixes very different tasks. Impossible and every Iron challenge demand broad campaign coverage. Imperial Gunner is a precise one-shot condition. The feeding objective asks you to arrange a special boss situation. Identify which kind of obstacle you face before replaying: improving a whole campaign loadout is a different job from setting up one well-timed shot."
+        ]
+      },
+      {
+        "id": "missing",
+        "heading": "How to Finish Missing Achievements Faster",
+        "paragraphs": [
+          "First check the exact requirement and the relevant stage, character or tower. Use the campaign map for missing clears and ratings, and your roster screens for hero and spell levels. A named character requirement will not advance just because a different hero reaches the same level.",
+          "Next group objectives that fit together. A normal campaign replay can develop a needed hero while advancing kill totals. Keep conflicting goals on separate attempts: a quick boss kill is poor preparation for a feeding target, and spending heavily on optional buildings can weaken an already fragile opening.",
+          "For interactive objectives, inspect the environment during stable wave intervals. For challenge goals, read the allowed towers before the battle and use the correct mode. Finish the campaign first, then work through Veteran, Impossible and Iron goals with a familiar roster. Record the specific condition still missing so your next replay answers one concrete problem."
+        ],
+        "links": [
+          {
+            "slug": "",
+            "label": "Kingdom Rush 6 Guide",
+            "description": "Return to the main guide hub."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many achievements are in Kingdom Rush 6?",
+        "answer": "The Steam global achievement page currently lists 53 achievements for Kingdom Rush 6: Genesis TD, all included in this index."
+      },
+      {
+        "question": "What is the Imperial Gunner achievement?",
+        "answer": "Defeat five enemies with one shot from the imperial walker. Five kills spread over separate shots do not satisfy the single-shot requirement."
+      },
+      {
+        "question": "How do you get Wandering Spirits?",
+        "answer": "Find every forest spirit in Silveroak Village. It is a stage scenery objective, separate from the Silver Oak\u2019s crowd-control achievement."
+      },
+      {
+        "question": "Is there an achievement for Impossible difficulty?",
+        "answer": "Yes. Supreme War Leader requires completing the campaign on Impossible. Patch 1 unlocks that difficulty after completing campaign stage 18."
+      },
+      {
+        "question": "Is there an achievement for every Iron Challenge?",
+        "answer": "Iron Fist requires winning all campaign Iron Mode challenges. It is one achievement covering the full set, not a separate Steam badge for each stage."
+      },
+      {
+        "question": "Which achievements are tied to specific heroes?",
+        "answer": "Battlemage requires level 10 Zefira, Sharpshooter level 10 Bolin, Time Saviour level 10 Gerald, and Battlebound level 10 Connor."
+      },
+      {
+        "question": "Do mobile versions use the same Steam achievement system?",
+        "answer": "This list describes Steam achievements. On mobile, check the achievement service and requirements shown by your version; the Steam page does not establish identical platform tracking."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "walkthrough",
+      "map-stages",
+      "heroes",
+      "towers",
+      "spells",
+      "enemies"
+    ],
+    "lastReviewed": "2026-10-15",
+    "sourceNotes": [
+      "All 53 names, conditions and snapshot percentages checked 2026-10-15: https://steamcommunity.com/stats/4259190/achievements . Editorial categories and practical recommendations are original; no unsupported click sequences added.",
+      "Patch progression facts: https://www.kingdomrushgenesis.com/News/534 . Related stage context: https://new.wikily.gg/kingdom-rush-6-genesis/stages ."
+    ]
+  },
+  {
+    "enabled": true,
+    "slug": "walkthrough",
+    "pageType": "guide",
+    "navLabel": "Walkthrough",
+    "title": "Kingdom Rush 6 Walkthrough: All 18 Stages & Bosses",
+    "description": "Kingdom Rush 6 walkthrough for all 18 campaign stages, with stage-by-stage strategy, boss fights, tower planning, heroes, spells, and challenge tips.",
+    "keywords": [
+      "kingdom rush 6 walkthrough",
+      "kingdom rush genesis walkthrough",
+      "kingdom rush genesis stage 11",
+      "kingdom rush 6 level 18"
+    ],
+    "primaryKeyword": "kingdom rush 6 walkthrough",
+    "secondaryKeywords": [
+      "kingdom rush genesis walkthrough",
+      "kingdom rush genesis stage 11",
+      "kingdom rush 6 level 18"
+    ],
+    "searchIntent": "Kingdom Rush 6 walkthrough for all 18 campaign stages, with stage-by-stage strategy, boss fights, tower planning, heroes, spells, and challenge tips.",
+    "priority": "P0",
+    "navVisible": true,
+    "parentSlug": "",
+    "wordCountTarget": 2400,
+    "factsStatus": "verified",
+    "hero": {
+      "eyebrow": "Genesis guide",
+      "heading": "Kingdom Rush 6 Walkthrough",
+      "lead": "The Kingdom Rush 6: Genesis campaign has 18 stages. This walkthrough covers every level in order, focusing on tower roles, hero positioning, spell timing, stage tools and boss preparation. It follows the October 6 Patch 1 changes, including the revised opening at stage 3 and extra defensive positions at stages 7 and 10."
+    },
+    "sections": [
+      {
+        "id": "before-starting",
+        "heading": "Before Starting the Campaign",
+        "paragraphs": [
+          "Use these plans as decisions to make during a run, rather than a fixed purchase script for every difficulty and roster. Inspect each wave preview, build a working damage area, and identify the last position where you can still stop a leak. Move heroes before the group arrives so they are fighting inside useful tower coverage.",
+          "Check your mode and upgrades before copying a campaign setup into a challenge. Iron restrictions change the towers you can use, while Classic Rush uses the original tower lines. On Casual, Patch 1 increases most enemy gold rewards by 20%; Normal, Veteran and Impossible do not receive that economy increase. Keep the same basic defensive priorities even if your upgrade timing differs.",
+          "Use the three stage groups below to jump to your current battle. For the campaign map, region order and compact boss markers, use Map & Stages. The stage notes here concentrate on what to build for and what deserves your attention during the fight."
+        ],
+        "links": [
+          {
+            "slug": "map-stages",
+            "label": "Map & Stages",
+            "description": "Find stage order and map information."
+          },
+          {
+            "slug": "patch-1",
+            "label": "Patch 1",
+            "description": "Check the current economy, layout and progression changes."
+          }
+        ]
+      },
+      {
+        "id": "stages-1-8",
+        "heading": "Stages 1\u20138 Walkthrough",
+        "paragraphs": [],
+        "subsections": [
+          {
+            "heading": "1. Linirean Castle",
+            "paragraphs": [
+              "Use the tutorial to establish a compact killing area rather than scattering cheap towers across every available position. The King supplies extra attacks in Campaign, but your own towers and Gerald still need to stop survivors. Upgrade damage that covers the busiest stretch, and move Gerald to intercept a leak before it passes the last useful tower. Save a spell for a group that threatens to escape instead of spending it on an isolated weak enemy. Aim for the three-star tutorial result first; leave the spies and vendor cart for a calmer replay if searching distracts you."
+            ]
+          },
+          {
+            "heading": "2. Arcane Academy",
+            "paragraphs": [
+              "Build around the Scholar Mage already on the map, then add blocking and complementary physical damage. Keep a hero near the point where survivors leave that combined coverage, with the other available to reinforce pressure elsewhere. The teleport statues can rescue enemies approaching the exit, but Welcome to the Masterclass specifically requires a clear without that help. On that attempt, use your emergency spell before a leak reaches the statues. Do the chess interaction during a safe interval. If a wave overwhelms you, strengthen the working kill zone before buying an unrelated distant tower."
+            ]
+          },
+          {
+            "heading": "3. Raided Farmlands",
+            "paragraphs": [
+              "Patch 1 eased early waves containing too many Crows or Shadow Blades and changed other wave pacing while keeping total gold income about the same. Plan from the current wave preview instead of copying an older opening second for second. Establish anti-air coverage for Crows alongside ground damage, and keep one hero ready for enemies slipping past the main group. A spell should answer a developing leak, not compensate for an entire lane with no coverage. Baby Jenkins and the fisherman provide separate interaction goals; handle those after your opening defense is stable."
+            ]
+          },
+          {
+            "heading": "4. Western Wall",
+            "paragraphs": [
+              "Treat the crane as support for a ground defense, not a substitute for ranged coverage. Start with towers covering the route you can also reinforce with heroes, then add damage for threats that survive the first block. Use the crane when a group of ground enemies is in its working area; keep anti-air towers responsible for Crows. Assign one hero to the pressured block and hold the second as a mobile response. Preserve a spell when the crane is unavailable or the group has moved beyond it. Crane kills and the stuck minecart are separate achievement tasks."
+            ]
+          },
+          {
+            "heading": "5. Silveroak Village",
+            "paragraphs": [
+              "The Silveroak\u2019s activated crowd control can buy a valuable damage window. Build towers that exploit a held group, and use a hero to keep enemies inside that coverage rather than chasing a weak survivor far upstream. Save the tree activation for pressure that matters; a premature use on a small group can leave it unavailable for the next threat. Maintain an answer to flying enemies independently of ground control. For Silver Blessings, wait for a large enough cluster before one activation. Search for the forest spirits during safe intervals so the interaction goal does not cost your clear."
+            ]
+          },
+          {
+            "heading": "6. Lozagon Tower",
+            "paragraphs": [
+              "Make Nivus part of your plan: his sequence offers book soldiers, Disintegrate and Brooms. Build a dependable damage core first, then use his assistance when it changes the fight instead of ignoring the stage tool. Keep heroes near surviving threats while book soldiers help hold the road. Disintegrate is useful for a dangerous eligible enemy, while the other effects help manage pressure. Avoid spending your whole spell reserve just before Nivus can solve the same problem. If pursuing Excelsior!, allow Disintegrate to secure its required kills rather than having your towers finish every target first."
+            ]
+          },
+          {
+            "heading": "7. Three-Side Ambush",
+            "paragraphs": [
+              "Patch 1 adds an exit-side tower spot in every mode, increasing the available spots from 11 to 12. Inspect it before reusing an older layout and consider it for a final damage or blocking position. Incoming pressure includes Shadow Blades emerging from roadside bushes, so keep a mobile hero and a spell available behind the main fight. Build coverage where enemies will actually pass after those appearances. The footman tent and horse riders provide extra help, but spending on them still competes with tower upgrades. For the cavalry achievement, keep using riders throughout a stable battle."
+            ]
+          },
+          {
+            "heading": "8. Fortress of Acaroth \u2014 Gor'Thok",
+            "paragraphs": [
+              "Prepare sustained ranged damage for Gor\u2019Thok\u2019s cart phase; blocking alone cannot stop that opening advance. Patch 1 also improves the path grid for Reinforcements and ends the stage when the boss dies. Use your heroes to handle the accompanying enemies while towers damage the cart. Once Gor\u2019Thok is on foot, blocking becomes relevant, but avoid sacrificing both heroes in the same danger area. Hold a damage spell for a useful boss window or a threatening escort group. Strengthen the exit approach before the encounter so a cart moving through your first line does not find an empty back line."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stages-9-13",
+        "heading": "Stages 9\u201313 Walkthrough",
+        "paragraphs": [],
+        "subsections": [
+          {
+            "heading": "9. Path of Peril",
+            "paragraphs": [
+              "The pillars offer powerful group removal but can kill your own ground units as well. Start by concentrating damage on the usable route, then choose a pillar opportunity where enemies gather. Move heroes and soldiers out of the landing area before triggering it. Clearing the resulting build position takes gold, so do not plan a tower there without budgeting for access. Keep a spell ready if your blocking line has to move for the pillar. The duel scene is a separate interaction; handle it when the lane is secure rather than confusing it with Renovations Needed\u2019s pillar-kill condition."
+            ]
+          },
+          {
+            "heading": "10. Abominable Lair \u2014 J.T.",
+            "paragraphs": [
+              "Use the Patch 1 layout: it adds a tower position near the exit and opens a back-line position. Consider those for dependable damage after J.T. reaches your main cluster. Build a ranged core before committing too much to soldiers the boss can consume. During the fight, tap frozen towers to restore their attacks and relocate heroes out of immediate danger. Save a spell for a moment when frozen towers leave a real damage gap. If pursuing All You Can Eat Buffet, make that a dedicated attempt; feeding the boss 30 enemies conflicts with simply killing it as fast as possible."
+            ]
+          },
+          {
+            "heading": "11. Frostbite Nest \u2014 Sarelgaz",
+            "paragraphs": [
+              "Build around physical damage and enough crowd clearing for spiders: Sarelgaz has strong magic resistance, so an all-magic plan is a poor boss answer. Put a hero near your main defensive line and keep the other ready to stop survivors instead of both standing in the boss\u2019s reach. When Sarelgaz leaves the battlefield, switch attention to incoming spiders rather than spending damage spells on an absent target. Restore boss pressure when she returns. Patch 1 fixes targeting near this stage\u2019s exits, making the final stretch useful coverage. Destroy egg nests when safe if working on Protein-Rich."
+            ]
+          },
+          {
+            "heading": "12. Ha'kraj Village",
+            "paragraphs": [
+              "Troll Gliders make anti-air coverage an opening requirement alongside your ground defense. Place ranged towers where they can keep firing along the approach, then support them with blocking and damage for the larger troll threats. Use one hero to stabilize the most pressured route while the second handles survivors or a developing gap. Watch what is escaping before choosing the next upgrade: more ground bodies cannot solve a flying leak. Keep a spell for a cluster that outlasts the main damage window. Search the village for every vase between dangerous moments if pursuing Wreak Havoc."
+            ]
+          },
+          {
+            "heading": "13. Stormcloud Halls \u2014 Moglok-Hai",
+            "paragraphs": [
+              "The Sunray Tower is central to the boss plan. Maintain defenses for both routes and use the stage weapon to create an opening against Moglok-Hai\u2019s shield. His movement between paths means concentrating everything on the currently busy side can leave the next one exposed. Keep heroes available for escorts, and hold a spell for pressure that arrives while your attention is on the boss. Protect the sorcerers if pursuing their survival achievement. Burning Sun specifically counts Sunray Tower damage, so let that weapon contribute throughout the encounter instead of trying to replace its job with ordinary towers."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stages-14-18",
+        "heading": "Stages 14\u201318 Walkthrough",
+        "paragraphs": [],
+        "subsections": [
+          {
+            "heading": "14. Brightwick Town",
+            "paragraphs": [
+              "The town\u2019s buildings share your budget with normal towers. Establish enough lane damage first, then improve the Armory and Blacksmith when their support will strengthen your active fighting area. Watch the graveyard: enemy deaths can create additional undead pressure, so clearing the first group does not necessarily finish the wave\u2019s work. Keep a hero able to respond near that renewed threat, with a spell available if it overlaps another group. Community Building requires fully upgrading the local buildings. Pursue the vehicle interaction separately during a safe interval rather than exhausting attention and gold on both goals at once."
+            ]
+          },
+          {
+            "heading": "15. Castle Blackburn \u2014 Lord Blackburn",
+            "paragraphs": [
+              "Prepare magic damage for the armored Lord Blackburn, with physical and crowd damage still covering the rest of the stage. Spread useful damage along the approach so a stun affecting nearby towers does not shut down your entire defense. Keep heroes out of a hopeless melee and use them to intercept escorts instead. Save a spell to cover the disruption or finish a dangerous group while towers recover. Patch 1 improves exit-side targeting here. If collecting the three strange fish, work during stable intervals; staring at the water during a boss disruption is an avoidable source of leaks."
+            ]
+          },
+          {
+            "heading": "16. Golden Grove",
+            "paragraphs": [
+              "Use the friendly Old Treants while they are available, and build a defense that can cope when corruption changes their role. Open with reliable damage and ground control near the routes that remain useful later, rather than depending on a friendly tree for the entire battle. Keep heroes flexible enough to cover extra enemies from the swamp or corrupted trees. Spend a spell when those threats overlap and exceed your tower coverage. Patch 1 adjusts exit targeting and makes non-Campaign versions start corrupted, so check the chosen mode. For the Treant kill objective, give the friendly trees real targets early."
+            ]
+          },
+          {
+            "heading": "17. Paladin Enclave",
+            "paragraphs": [
+              "Balance the main defense with attention to the stage\u2019s duel and betting objectives. Build a stable damage line before spending spare gold at the jousting stand; betting money is money unavailable for the next urgent tower upgrade. Use a hero to reinforce an emerging weakness while the other stays near a reliable fallback position. Keep a spell ready for the lane you are not watching during an interaction. Feeling Lucky needs five winning bets, while There Can Be Only One requires avoiding a lost duel. Plan those conditions explicitly instead of treating any successful campaign clear as sufficient."
+            ]
+          },
+          {
+            "heading": "18. Vez'nan's Tower \u2014 Vez'nan",
+            "paragraphs": [
+              "The final encounter tests sustained coverage through multiple phases. Build damage across the routes used by the copies, keep freeing locked towers, and avoid placing every fragile unit together near an illusion that is about to fall. When the real Vez\u2019nan emerges, reassess hero positions instead of blindly preserving the previous formation. Keep a spell available for the decisive phase while your standing towers handle escorts. A balanced defense is safer than selling all crowd coverage for boss damage. Promise Kept rewards the victory, and completing stage 18 unlocks Impossible under the Patch 1 progression rule."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "loadout",
+        "heading": "Tower, Hero and Spell Planning",
+        "paragraphs": [
+          "Choose coverage before chasing an overall ranking. Blocking creates time; physical and magic damage answer different defenses; ranged coverage must deal with flying enemies. Keep an area-damage option for groups and a dependable answer to a durable target. If your last attempt leaked flyers, solve that problem before buying another melee upgrade.",
+          "Give your hero pair different responsibilities. One can anchor a working damage area while the other covers a gap or handles a developing threat. Keep an emergency spell for the route that cannot recover quickly. Spending all spells together on an easy group can leave the dangerous follow-up unanswered.",
+          "Gold Prospectors is an optional economy choice after your opening is safe. A mine needs time and a useful place in the loadout; it cannot replace missing anti-air or urgent damage. Use the dedicated guide for its mining interruptions, skills and investment costs."
+        ],
+        "links": [
+          {
+            "slug": "towers",
+            "label": "Towers",
+            "description": "Match tower types to the threats that escaped."
+          },
+          {
+            "slug": "heroes",
+            "label": "Heroes",
+            "description": "Plan a complementary active pair."
+          },
+          {
+            "slug": "spells",
+            "label": "Spells",
+            "description": "Choose damage, support and control."
+          },
+          {
+            "slug": "tier-list",
+            "label": "Tier List",
+            "description": "Compare broader roster recommendations."
+          },
+          {
+            "slug": "gold-prospectors",
+            "label": "Gold Prospectors",
+            "description": "Decide whether mining fits your battle plan."
+          }
+        ]
+      },
+      {
+        "id": "boss-preparation",
+        "heading": "Boss Fight Preparation",
+        "paragraphs": [
+          "The six boss encounters are Gor\u2019Thok at stage 8, J.T. at 10, Sarelgaz at 11, Moglok-Hai at 13, Lord Blackburn at 15 and Vez\u2019nan at 18. Before a boss arrives, inspect both the main damage area and the exit approach. A strong front line is not enough if a disruption leaves no useful attacks afterward.",
+          "Keep a plan for accompanying enemies instead of putting every purchase into the boss target. Save key spells for actual damage opportunities, restore disabled towers, and relocate heroes when a boss mechanic makes their current position unsafe. If you fail, identify whether the cause was boss damage, an escort leak or a stage interaction; each calls for a different correction."
+        ],
+        "links": [
+          {
+            "slug": "enemies",
+            "label": "Enemies",
+            "description": "Recognize accompanying threats and resistances."
+          },
+          {
+            "slug": "achievements",
+            "label": "Achievements",
+            "description": "Separate a simple boss clear from special objective runs."
+          }
+        ]
+      },
+      {
+        "id": "challenges",
+        "heading": "Replays and Challenge Tips",
+        "paragraphs": [
+          "After clearing a stage, return with a specific goal: a missing star result, an achievement, or a challenge-mode victory. Read the challenge restrictions before investing in a setup. Do not assume a campaign placement will work unchanged with a smaller tower roster or a different opening.",
+          "For a difficult replay, change the part that failed first. Earlier anti-air coverage, a better-positioned block or a saved spell can matter more than replacing the whole loadout. Keep campaign strategies separate from special achievement arrangements such as feeding J.T. or reserving money for town buildings."
+        ],
+        "links": [
+          {
+            "slug": "",
+            "label": "Kingdom Rush 6 Guide",
+            "description": "Return to the main guide hub."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many stages are in Kingdom Rush 6?",
+        "answer": "The main Genesis campaign has 18 stages, covered in order in this walkthrough."
+      },
+      {
+        "question": "What is the hardest stage in Kingdom Rush 6?",
+        "answer": "There is no official universal hardest stage. Difficulty depends on your loadout, upgrades and mode; multi-phase boss encounters and layouts needing several coverage roles can be especially demanding."
+      },
+      {
+        "question": "How do I beat Stage 11 in Kingdom Rush 6?",
+        "answer": "At Frostbite Nest, prioritize physical damage for Sarelgaz, maintain crowd clearing for spiders, and use her absences to stabilize incoming waves. Keep heroes away from unnecessary boss contact and save damage spells for valid targets."
+      },
+      {
+        "question": "What is Level 18 in Kingdom Rush 6?",
+        "answer": "Level 18 is Vez\u2019nan\u2019s Tower, the final campaign battle. Prepare for the copies and the real Vez\u2019nan while keeping the routes defended."
+      },
+      {
+        "question": "Which stages have bosses?",
+        "answer": "Bosses appear at stages 8, 10, 11, 13, 15 and 18: Gor\u2019Thok, J.T., Sarelgaz, Moglok-Hai, Lord Blackburn and Vez\u2019nan respectively."
+      },
+      {
+        "question": "Where can I see the full Kingdom Rush 6 map?",
+        "answer": "Open the Map & Stages guide for the full campaign order and boss markers. This walkthrough focuses on battle planning for each stage."
+      },
+      {
+        "question": "Does Patch 1 change the walkthrough?",
+        "answer": "Yes. Stage 3 has gentler early waves, stage 7 has an extra exit-side position in all modes, and stage 10 Campaign has an extra exit-side position plus an unblocked back-line position. Use the current layout when placing towers."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "map-stages",
+      "achievements",
+      "gold-prospectors",
+      "heroes",
+      "towers",
+      "spells",
+      "tier-list",
+      "enemies",
+      "patch-1"
+    ],
+    "lastReviewed": "2026-10-15",
+    "sourceNotes": [
+      "Patch 1 stage 3 / 7 / 10 and targeting changes, Classic rules and progression: https://www.kingdomrushgenesis.com/News/534 .",
+      "All 18 names/order and boss mapping checked: https://new.wikily.gg/kingdom-rush-6-genesis/stages ; https://kingdomrush6.site/bosses . Stage tools cross-checked against individual Wikily stage entries; stage-specific achievement goals: https://steamcommunity.com/stats/4259190/achievements .",
+      "Strategy is editorial planning advice, not a claim of tested exact placement/wave scripts. No boss HP, wave counts or hidden phase thresholds asserted. Official Patch 1 takes precedence over older secondary stage data."
     ]
   }
 ]

@@ -79,7 +79,7 @@ export function pageSchemas(page: SeoPageDefinition): Schema[] {
 
   if (page.faq?.length) schemas.push(faqSchema(page.faq));
 
-  const lists = page.sections.flatMap(section => section.table ? [section.table] : []).filter(table => /roster|all 15|all 9|campaign order|classic tower|tier recommendations/i.test(table.caption));
+  const lists = page.sections.flatMap(section => section.table ? [section.table] : []).filter(table => /roster|all 15|all 9|campaign order|classic tower|tier recommendations/i.test(table.caption) || (page.slug === "achievements" && table.caption === "All 53 Steam achievements"));
   if (lists.length) schemas.push({
     "@context": "https://schema.org", "@type": "ItemList",
     name: page.hero.heading,

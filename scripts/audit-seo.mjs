@@ -44,7 +44,8 @@ for (const p of all) {
   check(sitemap.includes(`<loc>${origin+path}</loc>`),`${path}: missing sitemap entry`);
   check(!banned.test(html),`${path}: prohibited public residue`);
   const count = wordCount(main);
-  check(count >= (p.slug ? 800 : 1200),`${path}: only ${count} main-content English words`);
+  const minimumWords = { 'gold-prospectors': 1200, achievements: 1800, walkthrough: 1800 }[p.slug] ?? (p.slug ? 800 : 1200);
+  check(count >= minimumWords,`${path}: only ${count} main-content English words`);
   for (const s of p.sections) {
     check(html.includes(`id="${s.id}"`),`${path}: missing section anchor ${s.id}`);
     check(plain(main).includes(s.heading),`${path}: missing section ${s.heading}`);
@@ -60,8 +61,13 @@ for (const p of all) {
   for (const link of main.matchAll(/href="(\/[^"#]*)(?:#[^"]*)?"/g)) if (link[1]!==path && incoming.has(link[1])) incoming.set(link[1],incoming.get(link[1])+1);
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m => { try { const d=JSON.parse(m[1]);return Array.isArray(d)?d:[d]; } catch { errors.push(`${path}: malformed JSON-LD`);return []; } });
   const types = schemas.map(s => s['@type']);
-  const hasList = p.sections.some(s => s.table && /roster|all 15|all 9|campaign order|classic tower|tier recommendations/i.test(s.table.caption));
+  const hasList = p.slug === 'achievements' || p.sections.some(s => s.table && /roster|all 15|all 9|campaign order|classic tower|tier recommendations/i.test(s.table.caption));
   for (const type of p.slug?['WebPage','BreadcrumbList','FAQPage',...(hasList?['ItemList']:[])]:['WebSite','VideoGame','FAQPage']) check(types.includes(type),`${path}: missing ${type} schema`);
+  if (p.slug === 'achievements') {
+    const list = schemas.find(s => s['@type'] === 'ItemList')?.itemListElement ?? [];
+    check(list.length === 53 && new Set(list.map(item => item.name)).size === 53, `${path}: expected 53 unique achievements`);
+  }
+  if (p.slug === 'walkthrough') check((main.match(/<h3>\d+\. /g) ?? []).length === 18, `${path}: expected 18 stage headings`);
   check(!types.some(t => ['Offer','Review','AggregateRating','HowTo'].includes(t)),`${path}: unsupported schema`);
   const fs = schemas.find(s => s['@type']==='FAQPage');
   check(fs?.mainEntity.length===p.faq.length,`${path}: FAQ schema count mismatch`);

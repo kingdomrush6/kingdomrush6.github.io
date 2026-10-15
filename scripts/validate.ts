@@ -6,7 +6,7 @@ import { allPages, enabledCorePages, visibleCorePages } from "../content/registr
 import { pagePlainText } from "../lib/content";
 
 const launch = ["heroes", "towers", "tier-list", "classic-mode", "map-stages", "release-date", "spells"];
-const additions = ["enemies", "roadmap", "patch-1"];
+const additions = ["enemies", "roadmap", "patch-1", "gold-prospectors", "achievements", "walkthrough"];
 const errors: string[] = [];
 const check = (ok: unknown, message: string) => { if (!ok) errors.push(message); };
 check(siteConfig.hosting.siteUrl === "https://kingdomrush6.github.io", "Incorrect production origin");
