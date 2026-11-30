@@ -12,7 +12,8 @@ const check = (ok: unknown, message: string) => { if (!ok) errors.push(message);
 check(siteConfig.hosting.siteUrl === "https://kingdomrush6.github.io", "Incorrect production origin");
 check(siteConfig.hosting.basePath === "", "Production basePath must be empty");
 check(new Set(allPages.map(p => p.slug)).size === allPages.length, "Duplicate slugs");
-check(enabledCorePages.length === launch.length + additions.length, "Unexpected SEO page count");
+// Inner pages added later come from the page data; the launch and addition pages must still all be there.
+check(enabledCorePages.length >= launch.length + additions.length, "Unexpected SEO page count");
 for (const slug of [...launch, ...additions]) {
   check(enabledCorePages.some(p => p.slug === slug), `Missing launch page: ${slug}`);
   check(visibleCorePages.some(p => p.slug === slug), `Missing navigation entry: ${slug}`);

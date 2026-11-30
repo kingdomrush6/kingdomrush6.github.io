@@ -1166,7 +1166,8 @@
       "towers",
       "heroes",
       "spells",
-      "map-stages"
+      "map-stages",
+      "bosses"
     ],
     "lastReviewed": "2026-10-01"
   },
@@ -2231,7 +2232,8 @@
       "tier-list",
       "map-stages",
       "roadmap",
-      "patch-1"
+      "patch-1",
+      "bosses"
     ],
     "lastReviewed": "2026-10-06",
     "sourceNotes": [
@@ -2916,28 +2918,28 @@
               "120 gold",
               "120 gold",
               "40",
-              "3\u20135"
+              "3–5"
             ],
             [
               "II",
               "160 gold",
               "280 gold",
               "60",
-              "4\u20137"
+              "4–7"
             ],
             [
               "III",
               "220 gold",
               "500 gold",
               "90",
-              "7\u201311"
+              "7–11"
             ],
             [
               "IV",
               "300 gold",
               "800 gold",
               "120",
-              "10\u201315"
+              "10–15"
             ]
           ]
         },
@@ -2955,9 +2957,9 @@
         "heading": "How Gold Prospectors Generate Gold",
         "paragraphs": [
           "Without Reserve Miners, the tower mines when no eligible unblocked ground enemy is nearby and none of its miners is fighting. It dispatches miners toward such enemies instead of treating digging as unconditional passive income. This makes placement part of the economy: repeated combat can leave a seemingly safe investment producing very little.",
-          "Basic mining pays every 3 seconds: 1\u20132 gold at level I, 1\u20133 at II, 2\u20133 at III, and 2\u20134 at IV. All Gold Prospectors share a 300-gold mining cap per wave. Several mines therefore do not create a separate full allowance for each tower.",
-          "For a transparent baseline, divide cost by an assumed average payout per second. At level I, a midpoint payout of 1.5 every 3 seconds means 0.5 gold per second: 120 \u00f7 0.5 = 240 seconds, or 4 minutes of uninterrupted mining. At level IV, a midpoint payout of 3 every 3 seconds means 1 gold per second: 800 \u00f7 1 = 800 seconds, or 13 minutes 20 seconds.",
-          "Those are illustrative midpoint calculations, not guaranteed returns. They exclude skills, Gold Rush, the shared cap and every interruption. At the level-IV payout extremes, the same 800-gold investment takes 10\u201320 quiet minutes. A battle ending early can leave the investment unpaid even if the tower never stops digging."
+          "Basic mining pays every 3 seconds: 1–2 gold at level I, 1–3 at II, 2–3 at III, and 2–4 at IV. All Gold Prospectors share a 300-gold mining cap per wave. Several mines therefore do not create a separate full allowance for each tower.",
+          "For a transparent baseline, divide cost by an assumed average payout per second. At level I, a midpoint payout of 1.5 every 3 seconds means 0.5 gold per second: 120 ÷ 0.5 = 240 seconds, or 4 minutes of uninterrupted mining. At level IV, a midpoint payout of 3 every 3 seconds means 1 gold per second: 800 ÷ 1 = 800 seconds, or 13 minutes 20 seconds.",
+          "Those are illustrative midpoint calculations, not guaranteed returns. They exclude skills, Gold Rush, the shared cap and every interruption. At the level-IV payout extremes, the same 800-gold investment takes 10–20 quiet minutes. A battle ending early can leave the investment unpaid even if the tower never stops digging."
         ]
       },
       {
@@ -2991,7 +2993,7 @@
         "id": "ultimate",
         "heading": "Gold Rush Ultimate",
         "paragraphs": [
-          "Gold Rush comes from Ultimate Defenders in the barracks Upgrades tree, costing 5 upgrade points. It is separate from the three gold-bought level-IV skills. Once enabled, the tower strikes a large vein after 50 seconds of mining, paying 18\u201324 gold every half-second over 1.5 seconds.",
+          "Gold Rush comes from Ultimate Defenders in the barracks Upgrades tree, costing 5 upgrade points. It is separate from the three gold-bought level-IV skills. Once enabled, the tower strikes a large vein after 50 seconds of mining, paying 18–24 gold every half-second over 1.5 seconds.",
           "The relevant clock is mining time. Do not assume that merely surviving for 50 seconds guarantees a payout if the miners have spent that time fighting. A sheltered mine is better able to build toward the vein. Reserve Miners changes the value of a combat position because it keeps digging possible while soldiers engage.",
           "Plan the payout as help for later purchases. If a dangerous wave reaches your weak lane before the next vein, spend the gold you already have on defense. A future economic benefit cannot rescue a tower line that has already been bypassed."
         ]
@@ -3094,11 +3096,11 @@
       },
       {
         "question": "Does Gold Prospectors work in Classic Mode?",
-        "answer": "Classic Rush uses the original barracks progression instead of Gold Prospectors. Check each mode\u2019s tower restrictions before planning a mining strategy."
+        "answer": "Classic Rush uses the original barracks progression instead of Gold Prospectors. Check each mode’s tower restrictions before planning a mining strategy."
       },
       {
         "question": "Which towers are similar to Gold Prospectors?",
-        "answer": "Knights Order and Wildcat Huntresses are the other barracks choices, but their combat roles differ from the Prospectors\u2019 mining emphasis."
+        "answer": "Knights Order and Wildcat Huntresses are the other barracks choices, but their combat roles differ from the Prospectors’ mining emphasis."
       }
     ],
     "screenshots": [],
@@ -3110,7 +3112,7 @@
     ],
     "lastReviewed": "2026-10-15",
     "sourceNotes": [
-      "Reviewed 2026-10-15. Official Patch 1 Steam threshold: https://www.kingdomrushgenesis.com/News/534 ; 30 \u2192 28 stars. Matches current Wikily, while kingdomrush6.site retains the old 30-star value. No mobile numeric unlock asserted.",
+      "Reviewed 2026-10-15. Official Patch 1 Steam threshold: https://www.kingdomrushgenesis.com/News/534 ; 30 → 28 stars. Matches current Wikily, while kingdomrush6.site retains the old 30-star value. No mobile numeric unlock asserted.",
       "Base costs, HP, damage, skill names/costs, Ultimate: https://new.wikily.gg/kingdom-rush-6-genesis/towers/gold-prospectors ; https://kingdomrush6.site/towers/gold-prospectors . Mining cadence and cap cross-check: https://kingdomrush6.site/gold . Arithmetic is illustrative midpoint calculation, not guaranteed income."
     ]
   },
@@ -3157,7 +3159,7 @@
         "id": "all-achievements",
         "heading": "All 53 Kingdom Rush 6 Achievements",
         "paragraphs": [
-          "The complete Steam list is below, including the least commonly completed objectives. Category labels are our browsing groups, not categories assigned by Steam. Requirements are paraphrased while preserving their numeric targets. Use your browser\u2019s Find command to jump to a specific name such as Imperial Gunner or Wandering Spirits."
+          "The complete Steam list is below, including the least commonly completed objectives. Category labels are our browsing groups, not categories assigned by Steam. Requirements are paraphrased while preserving their numeric targets. Use your browser’s Find command to jump to a specific name such as Imperial Gunner or Wandering Spirits."
         ],
         "table": {
           "caption": "All 53 Steam achievements",
@@ -3573,13 +3575,13 @@
         "id": "stage-specific",
         "heading": "Stage-Specific Achievements",
         "paragraphs": [
-          "When a requirement names a location, return to that stage with one clear objective. A scenery search, a local weapon damage target and a boss victory can share a map without sharing a completion condition. Keep the table open for the exact target rather than relying on the stage\u2019s victory screen alone."
+          "When a requirement names a location, return to that stage with one clear objective. A scenery search, a local weapon damage target and a boss victory can share a map without sharing a completion condition. Keep the table open for the exact target rather than relying on the stage’s victory screen alone."
         ],
         "subsections": [
           {
             "heading": "Linirean Castle and Arcane Academy",
             "paragraphs": [
-              "At Linirean Castle, the tutorial result, disguised spies and vendor cart are separate tasks. Secure the defensive route before looking away to inspect scenery. Arcane Academy pairs the chess interaction with Welcome to the Masterclass, whose condition is a clear without activating the statues\u2019 teleport. For that run, stop leaks before the statues intervene; winning after a rescue misses the special restriction."
+              "At Linirean Castle, the tutorial result, disguised spies and vendor cart are separate tasks. Secure the defensive route before looking away to inspect scenery. Arcane Academy pairs the chess interaction with Welcome to the Masterclass, whose condition is a clear without activating the statues’ teleport. For that run, stop leaks before the statues intervene; winning after a rescue misses the special restriction."
             ]
           },
           {
@@ -3591,7 +3593,7 @@
           {
             "heading": "Brightwick Town and Paladin Enclave",
             "paragraphs": [
-              "Community Building concerns the town\u2019s own buildings, while Depower of Love concerns its unusual vehicle. Reserve a building budget after your lane is secure. At Paladin Enclave, Feeling Lucky needs five winning bets, whereas There Can Be Only One asks for a defense without a lost duel. Keep those conditions distinct when planning a replay; neither is simply a reward for finishing stage 17."
+              "Community Building concerns the town’s own buildings, while Depower of Love concerns its unusual vehicle. Reserve a building budget after your lane is secure. At Paladin Enclave, Feeling Lucky needs five winning bets, whereas There Can Be Only One asks for a defense without a lost duel. Keep those conditions distinct when planning a replay; neither is simply a reward for finishing stage 17."
             ]
           },
           {
@@ -3675,7 +3677,7 @@
       },
       {
         "question": "How do you get Wandering Spirits?",
-        "answer": "Find every forest spirit in Silveroak Village. It is a stage scenery objective, separate from the Silver Oak\u2019s crowd-control achievement."
+        "answer": "Find every forest spirit in Silveroak Village. It is a stage scenery objective, separate from the Silver Oak’s crowd-control achievement."
       },
       {
         "question": "Is there an achievement for Impossible difficulty?",
@@ -3763,7 +3765,7 @@
       },
       {
         "id": "stages-1-8",
-        "heading": "Stages 1\u20138 Walkthrough",
+        "heading": "Stages 1–8 Walkthrough",
         "paragraphs": [],
         "subsections": [
           {
@@ -3793,7 +3795,7 @@
           {
             "heading": "5. Silveroak Village",
             "paragraphs": [
-              "The Silveroak\u2019s activated crowd control can buy a valuable damage window. Build towers that exploit a held group, and use a hero to keep enemies inside that coverage rather than chasing a weak survivor far upstream. Save the tree activation for pressure that matters; a premature use on a small group can leave it unavailable for the next threat. Maintain an answer to flying enemies independently of ground control. For Silver Blessings, wait for a large enough cluster before one activation. Search for the forest spirits during safe intervals so the interaction goal does not cost your clear."
+              "The Silveroak’s activated crowd control can buy a valuable damage window. Build towers that exploit a held group, and use a hero to keep enemies inside that coverage rather than chasing a weak survivor far upstream. Save the tree activation for pressure that matters; a premature use on a small group can leave it unavailable for the next threat. Maintain an answer to flying enemies independently of ground control. For Silver Blessings, wait for a large enough cluster before one activation. Search for the forest spirits during safe intervals so the interaction goal does not cost your clear."
             ]
           },
           {
@@ -3809,34 +3811,34 @@
             ]
           },
           {
-            "heading": "8. Fortress of Acaroth \u2014 Gor'Thok",
+            "heading": "8. Fortress of Acaroth — Gor'Thok",
             "paragraphs": [
-              "Prepare sustained ranged damage for Gor\u2019Thok\u2019s cart phase; blocking alone cannot stop that opening advance. Patch 1 also improves the path grid for Reinforcements and ends the stage when the boss dies. Use your heroes to handle the accompanying enemies while towers damage the cart. Once Gor\u2019Thok is on foot, blocking becomes relevant, but avoid sacrificing both heroes in the same danger area. Hold a damage spell for a useful boss window or a threatening escort group. Strengthen the exit approach before the encounter so a cart moving through your first line does not find an empty back line."
+              "Prepare sustained ranged damage for Gor’Thok’s cart phase; blocking alone cannot stop that opening advance. Patch 1 also improves the path grid for Reinforcements and ends the stage when the boss dies. Use your heroes to handle the accompanying enemies while towers damage the cart. Once Gor’Thok is on foot, blocking becomes relevant, but avoid sacrificing both heroes in the same danger area. Hold a damage spell for a useful boss window or a threatening escort group. Strengthen the exit approach before the encounter so a cart moving through your first line does not find an empty back line."
             ]
           }
         ]
       },
       {
         "id": "stages-9-13",
-        "heading": "Stages 9\u201313 Walkthrough",
+        "heading": "Stages 9–13 Walkthrough",
         "paragraphs": [],
         "subsections": [
           {
             "heading": "9. Path of Peril",
             "paragraphs": [
-              "The pillars offer powerful group removal but can kill your own ground units as well. Start by concentrating damage on the usable route, then choose a pillar opportunity where enemies gather. Move heroes and soldiers out of the landing area before triggering it. Clearing the resulting build position takes gold, so do not plan a tower there without budgeting for access. Keep a spell ready if your blocking line has to move for the pillar. The duel scene is a separate interaction; handle it when the lane is secure rather than confusing it with Renovations Needed\u2019s pillar-kill condition."
+              "The pillars offer powerful group removal but can kill your own ground units as well. Start by concentrating damage on the usable route, then choose a pillar opportunity where enemies gather. Move heroes and soldiers out of the landing area before triggering it. Clearing the resulting build position takes gold, so do not plan a tower there without budgeting for access. Keep a spell ready if your blocking line has to move for the pillar. The duel scene is a separate interaction; handle it when the lane is secure rather than confusing it with Renovations Needed’s pillar-kill condition."
             ]
           },
           {
-            "heading": "10. Abominable Lair \u2014 J.T.",
+            "heading": "10. Abominable Lair — J.T.",
             "paragraphs": [
               "Use the Patch 1 layout: it adds a tower position near the exit and opens a back-line position. Consider those for dependable damage after J.T. reaches your main cluster. Build a ranged core before committing too much to soldiers the boss can consume. During the fight, tap frozen towers to restore their attacks and relocate heroes out of immediate danger. Save a spell for a moment when frozen towers leave a real damage gap. If pursuing All You Can Eat Buffet, make that a dedicated attempt; feeding the boss 30 enemies conflicts with simply killing it as fast as possible."
             ]
           },
           {
-            "heading": "11. Frostbite Nest \u2014 Sarelgaz",
+            "heading": "11. Frostbite Nest — Sarelgaz",
             "paragraphs": [
-              "Build around physical damage and enough crowd clearing for spiders: Sarelgaz has strong magic resistance, so an all-magic plan is a poor boss answer. Put a hero near your main defensive line and keep the other ready to stop survivors instead of both standing in the boss\u2019s reach. When Sarelgaz leaves the battlefield, switch attention to incoming spiders rather than spending damage spells on an absent target. Restore boss pressure when she returns. Patch 1 fixes targeting near this stage\u2019s exits, making the final stretch useful coverage. Destroy egg nests when safe if working on Protein-Rich."
+              "Build around physical damage and enough crowd clearing for spiders: Sarelgaz has strong magic resistance, so an all-magic plan is a poor boss answer. Put a hero near your main defensive line and keep the other ready to stop survivors instead of both standing in the boss’s reach. When Sarelgaz leaves the battlefield, switch attention to incoming spiders rather than spending damage spells on an absent target. Restore boss pressure when she returns. Patch 1 fixes targeting near this stage’s exits, making the final stretch useful coverage. Destroy egg nests when safe if working on Protein-Rich."
             ]
           },
           {
@@ -3846,26 +3848,26 @@
             ]
           },
           {
-            "heading": "13. Stormcloud Halls \u2014 Moglok-Hai",
+            "heading": "13. Stormcloud Halls — Moglok-Hai",
             "paragraphs": [
-              "The Sunray Tower is central to the boss plan. Maintain defenses for both routes and use the stage weapon to create an opening against Moglok-Hai\u2019s shield. His movement between paths means concentrating everything on the currently busy side can leave the next one exposed. Keep heroes available for escorts, and hold a spell for pressure that arrives while your attention is on the boss. Protect the sorcerers if pursuing their survival achievement. Burning Sun specifically counts Sunray Tower damage, so let that weapon contribute throughout the encounter instead of trying to replace its job with ordinary towers."
+              "The Sunray Tower is central to the boss plan. Maintain defenses for both routes and use the stage weapon to create an opening against Moglok-Hai’s shield. His movement between paths means concentrating everything on the currently busy side can leave the next one exposed. Keep heroes available for escorts, and hold a spell for pressure that arrives while your attention is on the boss. Protect the sorcerers if pursuing their survival achievement. Burning Sun specifically counts Sunray Tower damage, so let that weapon contribute throughout the encounter instead of trying to replace its job with ordinary towers."
             ]
           }
         ]
       },
       {
         "id": "stages-14-18",
-        "heading": "Stages 14\u201318 Walkthrough",
+        "heading": "Stages 14–18 Walkthrough",
         "paragraphs": [],
         "subsections": [
           {
             "heading": "14. Brightwick Town",
             "paragraphs": [
-              "The town\u2019s buildings share your budget with normal towers. Establish enough lane damage first, then improve the Armory and Blacksmith when their support will strengthen your active fighting area. Watch the graveyard: enemy deaths can create additional undead pressure, so clearing the first group does not necessarily finish the wave\u2019s work. Keep a hero able to respond near that renewed threat, with a spell available if it overlaps another group. Community Building requires fully upgrading the local buildings. Pursue the vehicle interaction separately during a safe interval rather than exhausting attention and gold on both goals at once."
+              "The town’s buildings share your budget with normal towers. Establish enough lane damage first, then improve the Armory and Blacksmith when their support will strengthen your active fighting area. Watch the graveyard: enemy deaths can create additional undead pressure, so clearing the first group does not necessarily finish the wave’s work. Keep a hero able to respond near that renewed threat, with a spell available if it overlaps another group. Community Building requires fully upgrading the local buildings. Pursue the vehicle interaction separately during a safe interval rather than exhausting attention and gold on both goals at once."
             ]
           },
           {
-            "heading": "15. Castle Blackburn \u2014 Lord Blackburn",
+            "heading": "15. Castle Blackburn — Lord Blackburn",
             "paragraphs": [
               "Prepare magic damage for the armored Lord Blackburn, with physical and crowd damage still covering the rest of the stage. Spread useful damage along the approach so a stun affecting nearby towers does not shut down your entire defense. Keep heroes out of a hopeless melee and use them to intercept escorts instead. Save a spell to cover the disruption or finish a dangerous group while towers recover. Patch 1 improves exit-side targeting here. If collecting the three strange fish, work during stable intervals; staring at the water during a boss disruption is an avoidable source of leaks."
             ]
@@ -3879,13 +3881,13 @@
           {
             "heading": "17. Paladin Enclave",
             "paragraphs": [
-              "Balance the main defense with attention to the stage\u2019s duel and betting objectives. Build a stable damage line before spending spare gold at the jousting stand; betting money is money unavailable for the next urgent tower upgrade. Use a hero to reinforce an emerging weakness while the other stays near a reliable fallback position. Keep a spell ready for the lane you are not watching during an interaction. Feeling Lucky needs five winning bets, while There Can Be Only One requires avoiding a lost duel. Plan those conditions explicitly instead of treating any successful campaign clear as sufficient."
+              "Balance the main defense with attention to the stage’s duel and betting objectives. Build a stable damage line before spending spare gold at the jousting stand; betting money is money unavailable for the next urgent tower upgrade. Use a hero to reinforce an emerging weakness while the other stays near a reliable fallback position. Keep a spell ready for the lane you are not watching during an interaction. Feeling Lucky needs five winning bets, while There Can Be Only One requires avoiding a lost duel. Plan those conditions explicitly instead of treating any successful campaign clear as sufficient."
             ]
           },
           {
-            "heading": "18. Vez'nan's Tower \u2014 Vez'nan",
+            "heading": "18. Vez'nan's Tower — Vez'nan",
             "paragraphs": [
-              "The final encounter tests sustained coverage through multiple phases. Build damage across the routes used by the copies, keep freeing locked towers, and avoid placing every fragile unit together near an illusion that is about to fall. When the real Vez\u2019nan emerges, reassess hero positions instead of blindly preserving the previous formation. Keep a spell available for the decisive phase while your standing towers handle escorts. A balanced defense is safer than selling all crowd coverage for boss damage. Promise Kept rewards the victory, and completing stage 18 unlocks Impossible under the Patch 1 progression rule."
+              "The final encounter tests sustained coverage through multiple phases. Build damage across the routes used by the copies, keep freeing locked towers, and avoid placing every fragile unit together near an illusion that is about to fall. When the real Vez’nan emerges, reassess hero positions instead of blindly preserving the previous formation. Keep a spell available for the decisive phase while your standing towers handle escorts. A balanced defense is safer than selling all crowd coverage for boss damage. Promise Kept rewards the victory, and completing stage 18 unlocks Impossible under the Patch 1 progression rule."
             ]
           }
         ]
@@ -3930,7 +3932,7 @@
         "id": "boss-preparation",
         "heading": "Boss Fight Preparation",
         "paragraphs": [
-          "The six boss encounters are Gor\u2019Thok at stage 8, J.T. at 10, Sarelgaz at 11, Moglok-Hai at 13, Lord Blackburn at 15 and Vez\u2019nan at 18. Before a boss arrives, inspect both the main damage area and the exit approach. A strong front line is not enough if a disruption leaves no useful attacks afterward.",
+          "The six boss encounters are Gor’Thok at stage 8, J.T. at 10, Sarelgaz at 11, Moglok-Hai at 13, Lord Blackburn at 15 and Vez’nan at 18. Before a boss arrives, inspect both the main damage area and the exit approach. A strong front line is not enough if a disruption leaves no useful attacks afterward.",
           "Keep a plan for accompanying enemies instead of putting every purchase into the boss target. Save key spells for actual damage opportunities, restore disabled towers, and relocate heroes when a boss mechanic makes their current position unsafe. If you fail, identify whether the cause was boss damage, an escort leak or a stage interaction; each calls for a different correction."
         ],
         "links": [
@@ -3977,11 +3979,11 @@
       },
       {
         "question": "What is Level 18 in Kingdom Rush 6?",
-        "answer": "Level 18 is Vez\u2019nan\u2019s Tower, the final campaign battle. Prepare for the copies and the real Vez\u2019nan while keeping the routes defended."
+        "answer": "Level 18 is Vez’nan’s Tower, the final campaign battle. Prepare for the copies and the real Vez’nan while keeping the routes defended."
       },
       {
         "question": "Which stages have bosses?",
-        "answer": "Bosses appear at stages 8, 10, 11, 13, 15 and 18: Gor\u2019Thok, J.T., Sarelgaz, Moglok-Hai, Lord Blackburn and Vez\u2019nan respectively."
+        "answer": "Bosses appear at stages 8, 10, 11, 13, 15 and 18: Gor’Thok, J.T., Sarelgaz, Moglok-Hai, Lord Blackburn and Vez’nan respectively."
       },
       {
         "question": "Where can I see the full Kingdom Rush 6 map?",
@@ -4002,7 +4004,8 @@
       "spells",
       "tier-list",
       "enemies",
-      "patch-1"
+      "patch-1",
+      "bosses"
     ],
     "lastReviewed": "2026-10-15",
     "sourceNotes": [
@@ -4010,5 +4013,112 @@
       "All 18 names/order and boss mapping checked: https://new.wikily.gg/kingdom-rush-6-genesis/stages ; https://kingdomrush6.site/bosses . Stage tools cross-checked against individual Wikily stage entries; stage-specific achievement goals: https://steamcommunity.com/stats/4259190/achievements .",
       "Strategy is editorial planning advice, not a claim of tested exact placement/wave scripts. No boss HP, wave counts or hidden phase thresholds asserted. Official Patch 1 takes precedence over older secondary stage data."
     ]
+  },
+  {
+    "enabled": true,
+    "slug": "bosses",
+    "pageType": "guide",
+    "navLabel": "Bosses",
+    "title": "Kingdom Rush 6: Genesis Bosses – All 6 Boss Stages",
+    "description": "All six Kingdom Rush 6: Genesis bosses with their stage numbers, what to bring into each boss stage, and what to change when a boss attempt fails.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Kingdom Rush 6: Genesis Bosses: All Six Boss Stages & Tips",
+      "lead": "Kingdom Rush 6: Genesis has six main-campaign bosses, from Gor’Thok at stage 8 to Vez’nan at stage 18. If you’re looking for the spider boss, that’s Sarelgaz at stage 11. Use the boss’s stage number to find the encounter on the campaign map, then check which heroes, towers, and spells you can bring before choosing a strategy. On Steam, check the achievement requirement separately from the stage clear. The table below lists all six encounters in order, and the checklist helps you prepare for a first attempt or decide what to change on a retry.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "all-six-campaign-bosses-and-their-stage-numbers",
+        "heading": "All Six Campaign Bosses and Their Stage Numbers",
+        "paragraphs": [
+          "J.T. appears at stage 10.",
+          "Sarelgaz, the spider boss, appears at stage 11.",
+          "Moglok-Hai appears at stage 13.",
+          "Lord Blackburn appears at stage 15.",
+          "Vez’nan appears at stage 18, Vez’nan’s Tower.",
+          "These are the boss encounters in the main campaign. For the stages between boss fights, see the full campaign map at /map-stages/, which runs from Linirean Castle to Vez’nan’s Tower."
+        ],
+        "table": {
+          "caption": "Kingdom Rush 6: Genesis Kingdom Rush Genesis Bosses at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "All Six Campaign Bosses and Their Stage Numbers",
+              "Gor’Thok appears at stage 8."
+            ],
+            [
+              "What to Check Before Starting a Boss Stage",
+              "Select the boss’s listed stage on the campaign map, then check which heroes, towers, and spells are available for that run."
+            ],
+            [
+              "What to Change If a Boss Attempt Fails",
+              "Start with the first thing that went wrong, not the enemy that finally ended the run."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "boss-by-boss-preparation-notes",
+        "heading": "Boss-by-Boss Preparation Notes",
+        "paragraphs": [
+          "Gor’Thok, stage 8 (Fortress of Acaroth): the fight opens with a cart phase, and blocking does not stop that advance. Bring towers that keep hitting the cart from range, and let your heroes deal with the enemies travelling alongside it. Soldiers become useful again once Gor’Thok continues on foot.",
+          "J.T., stage 10 (Abominable Lair): J.T. freezes towers, so tap frozen towers to bring their attacks back and move heroes out of harm’s way. Lean on ranged damage rather than a large soldier investment the boss can eat through. Since Patch 1, an extra tower position near the exit gives you a dependable last line.",
+          "Sarelgaz, stage 11 (Frostbite Nest): she has strong magic resistance, so physical damage should carry the fight while other towers keep clearing spiders. When she leaves the battlefield, use the pause to stabilise the incoming waves and keep one hero free to catch survivors.",
+          "Moglok-Hai, stage 13 (Stormcloud Halls): the stage’s Sunray Tower is the key to opening his shield. He moves between routes, so keep both paths defended instead of stacking everything on whichever side is busy, and keep a spell in reserve for the moment the shield is down.",
+          "Lord Blackburn, stage 15 (Castle Blackburn): he is heavily armoured, so magic damage does the most to him, while physical and crowd damage handle the rest of the stage. His stun affects nearby towers, so spread damage along the approach rather than clustering it, and use heroes to intercept escorts instead of trading blows with him.",
+          "Vez’nan, stage 18 (Vez’nan’s Tower): the final battle runs through several phases, with copies on more than one route. Cover each route, keep freeing locked towers, and avoid parking fragile units next to an illusion that is about to fall. When the real Vez’nan appears, check where your heroes stand before the next phase starts.",
+          "These notes cover the boss itself. For the waves before each boss and the full tower positions on every stage, follow the stage-by-stage walkthrough, and use the enemies guide for the regular units that travel with them."
+        ]
+      },
+      {
+        "id": "what-to-check-before-starting-a-boss-stage",
+        "heading": "What to Check Before Starting a Boss Stage",
+        "paragraphs": [
+          "Select the boss’s listed stage on the campaign map, then check which heroes, towers, and spells are available for that run. In a normal campaign loadout, you can bring two heroes, five tower types, and three spells. Those numbers describe how much you can bring, not what you need to unlock the encounter."
+        ]
+      },
+      {
+        "id": "what-to-change-if-a-boss-attempt-fails",
+        "heading": "What to Change If a Boss Attempt Fails",
+        "paragraphs": [
+          "Start with the first thing that went wrong, not the enemy that finally ended the run. If regular enemies slipped through before the boss arrived, work on that route first. If the early waves held, watch where your defense stops dealing damage once the boss enters."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many bosses are in Kingdom Rush 6: Genesis?",
+        "answer": "There are six boss fights across the 18-stage main campaign. The stage numbers are campaign positions, not boss numbers: stage 8 is where you find the first of the six encounters. If you’re looking for the next fight, check the next marked stage rather than assuming every level has a boss."
+      },
+      {
+        "question": "Does the campaign boss marker tell me when the boss appears?",
+        "answer": "The marker identifies the encounter on that stage, not the wave when it begins. Use it to select the right battle, but don’t base your opening on it. The enemies you have to deal with before the boss arrives are a separate part of the fight."
+      },
+      {
+        "question": "Can I bring my normal boss loadout into Classic Mode?",
+        "answer": "Not as-is. Classic Mode gives you one hero and restricts you to the original Archer, Barracks, Mage, and Artillery tower lines. Rain of Fire and Reinforcements are your only spells. If your usual plan relies on both heroes or a different spell, account for that before you retry the stage."
+      }
+    ],
+    "relatedSlugs": [
+      "enemies",
+      "walkthrough",
+      "classic-mode"
+    ],
+    "lastReviewed": "2026-11-30",
+    "keywords": [
+      "kingdom rush 6: genesis kingdom rush genesis bosses"
+    ],
+    "primaryKeyword": "kingdom rush 6: genesis kingdom rush genesis bosses",
+    "secondaryKeywords": [],
+    "searchIntent": "This Kingdom Rush 6: Genesis bosses guide lists each one with where to find it, what you need before attempting it, and what you get for completing it.",
+    "priority": "P2",
+    "parentSlug": "",
+    "wordCountTarget": 850,
+    "factsStatus": "verified",
+    "screenshots": []
   }
 ]
